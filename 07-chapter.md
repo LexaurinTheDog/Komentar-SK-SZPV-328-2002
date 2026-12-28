@@ -414,6 +414,11 @@ Ustanovenie sa týka odchodného, teda jednorazovej dávky vyplácanej pri skon�
 
 Ustanovenie je vstupnou normou k prechodnému režimu nároku na výsluhový dôchodok pre policajtov a profesionálnych vojakov, ktorých služobný pomer vznikol pred 1. májom 2013 a skončil po tomto dátume. Rovnako ako pri výsluhovom príspevku (§ 143x) platí kĺzavá stupnica: pôvodná hranica pätnástich rokov trvania služobného pomeru (platná pre pomery ukončené výlučne pred 1. májom 2013) sa postupne zvyšuje až na dvadsaťpäť rokov pre tých, ktorých doba služby pred 1. májom 2013 bola najkratšia — teda čím menšiu časť služby príslušník odslúžil v starom (miernejšom) režime, tým dlhšia celková doba trvania služobného pomeru sa od neho vyžaduje na vznik nároku na výsluhový dôchodok. Jednotlivé písmená a) až k) tak predstavujú jedenásť kombinácií celkovej a „starej“ doby služby, ktoré sú následne podkladom pre výpočet konkrétnej výmery dôchodku podľa nasledujúceho § 143ab.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/7/2023](https://obcan.justice.sk/content/public/item/d2b2116a-b263-43c1-8c2e-49ca595f9c06) — 30. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-7-2023.md)
+  > „Posudzovanie tohto konfliktu intertemporality by sa malo riadiť hľadiskom proporcionality a malo by viesť k záveru o takom spôsobe legislatívneho riešenia časového stretu právnych úprav, ktoré by nenarušilo princíp právnej istoty, ako ani princíp rovnosti, ale ich primeraným spôsobom vyvažovalo (pozri napríklad nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 25/05). V individuálnej rovine, teda v kontexte na tu prejednávaný prípad vo vzťahu k žalobkyni prechodné ustanovenia § 143aa, § 143ab a § 143ac sú odrazom primeraného a postupného realizovania zmien zavedených zákonom č. 80/2013 Z. z.“
+
 ### § 143ab
 
 

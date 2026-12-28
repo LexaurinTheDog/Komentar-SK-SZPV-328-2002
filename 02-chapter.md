@@ -488,6 +488,14 @@ Výsluhový dôchodok
 
 Ustanovenie zakladá základný nárok na výsluhový dôchodok — hlavnú dávku výsluhového zabezpečenia — podmienený spravidla 25-ročným trvaním služobného pomeru (odsek 1). Odsek 2 umožňuje započítanie doby poberania invalidného výsluhového dôchodku do tejto 25-ročnej hranice, pričom základ pre výpočet sa zvyšuje o rovnaké percentá, akými by sa medzičasom zvyšoval invalidný výsluhový dôchodok. Odseky 3 a 4 riešia osobitnú situáciu, keď služobný pomer skončil zo sankčných dôvodov (strata hodnosti, prepustenie pre odsúdenie za úmyselný trestný čin alebo zločin, resp. pri vojakoch aj pre porušenie základných povinností či podanie obžaloby) — v takom prípade nárok na výsluhový dôchodok a jeho výplatu nevzniká ihneď po skončení služby, ale až po dovŕšení veku potrebného na nárok na starobný dôchodok podľa všeobecných predpisov o sociálnom poistení, teda zákon takto odsúva vyplácanie dávky na neskorší okamih. Odsek 5 stanovuje, že pri takto oneskorenom vzniku nároku sa dôchodok vypočíta zo základu ku dňu skončenia služobného pomeru, ktorý sa následne zvyšuje (valorizuje) až do dňa skutočného vzniku nároku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/66/2025](https://obcan.justice.sk/content/public/item/424ff427-38e4-477b-945a-5def6ad43145) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-66-2025.md)
+  > „Na zdôraznenie správnosti týchto záverov je potrebné zdôrazniť, že nie nástup do štátnej služby príslušníka, ale až splnenie podmienok podľa § 38 ods. 1 zákona č. 328/2002 Z.z. boli predpokladom na priznanie výsluhového dôchodku. Zhodne a v podstate rovnako tomu bolo aj u poistencov vo všeobecnom systéme sociálneho poistenia po nadobudnutí účinnosti zákona č. 461/2003 Z.z. o sociálnom poistení, podľa ktorého s účinnosťou od 01. januára 2004 sa zmenili podmienky vzniku nároku žiadateľov, napríklad aj na starobný dôchodok.“
+- *NSS SR* [7Ssk/33/2023](https://obcan.justice.sk/content/public/item/d4323f78-9a94-4718-b748-99dd5306c153) — 28. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-33-2023.md)
+  > „Ustanovenie § 38 zákona č. 328/2002 Z. z. však ani do 30. apríla 2013, ani od 1. mája 2013 neviaže nárok na výsluhový dôchodok na dosiahnutie určitého (dôchodkového) veku, ale výlučne na určité trvanie služobného pomeru. Pri zohľadnení predpokladov pre vstup do tohto pomeru mohol policajt podľa predpisov účinných do 30. apríla 2013 získať 15 rokov služobného pomeru približne vo veku 35 až 36 rokov, teda v zásade ani nie v polovici obvyklého profesijného života a spravidla na úplnom vrchole jeho telesných a duševných síl. Nemožno teda povedať, že by predĺženie tejto doby znemožňovalo alebo ohrozovalo možnosť získať aj potrebnú novú dobu služby.“
+  *Poznámka:* Rozhodnutie sa týka prechodu z 15-ročnej na 25-ročnú dobu služby (novela č. 80/2013 Z. z.); súčasné znenie § 38 ods. 3 viaže pri niektorých dôvodoch skončenia služobného pomeru vznik nároku aj na dovŕšenie dôchodkového veku.
+
 ### § 39
 
 **Doslovné znenie:**
@@ -498,6 +506,12 @@ Ustanovenie obsahuje vzorec na výpočet výmery výsluhového dôchodku. Zákla
 
 Invalidný výsluhový dôchodok
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1So/5/2017](https://obcan.justice.sk/content/public/item/cccf769f-a892-4c68-8be1-917121ebb451) — 11. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1So-5-2017.md)
+  > „Z ustanovení § 38, § 39 a § 128 ods. 1 zák. č. 328/2002 Z. z. vyplýva, že nemožno stotožňovať dobu pre vznik nároku na výsluhový dôchodok (trvanie služobného pomeru v rozsahu zakladajúcom nárok na výsluhový dôchodok) a spôsob určenia sumy výsluhového dôchodku.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 39 pred novelou č. 80/2013 Z. z. (iná výmera a iné maximum výsluhového dôchodku).
+
 ### § 40
 
 **Doslovné znenie:**
@@ -507,6 +521,12 @@ Invalidný výsluhový dôchodok
 > **(2)** Nárok na invalidný výsluhový dôchodok podľa odseku 1 trvá počas invalidity, najdlhšie však do dňa predchádzajúceho dňu opätovného prijatia do služobného pomeru policajta alebo profesionálneho vojaka podľa osobitných predpisov32) alebo do dňa predchádzajúceho dňu priznania výsluhového dôchodku.
 
 Toto ustanovenie zakladá nárok na invalidný výsluhový dôchodok pre policajta alebo profesionálneho vojaka, ktorý sa v dôsledku služobného úrazu alebo choroby z povolania stal invalidným v zmysle § 44. Nárok vzniká odo dňa vzniku invalidity, najskôr však odo dňa skončenia služobného pomeru — dávka teda nemôže súbežne nahrádzať služobný plat počas trvania služby. Odsek 2 vymedzuje trvanie nároku — počas trvania invalidity, najdlhšie však do dňa predchádzajúceho opätovnému prijatiu do služobného pomeru (kedy sa poberateľ vracia k aktívnej službe) alebo do dňa predchádzajúceho priznaniu riadneho výsluhového dôchodku podľa § 38 a § 39, na ktorý mu v tom čase prípadne vznikne samostatný nárok.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžso/72/2014](https://obcan.justice.sk/content/public/item/72131433-213b-458e-a89e-21b6385de0c9) — 31. 5. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-72-2014.md)
+  > „Ako bolo vo vyššie citovanom texte rozsudku naznačené, výklad ustanovenia § 40 ods. 1 zák. č. 328/2002 Z. z. nielenže nevylučuje ale aj logicky viaže nárok na invalidný výsluhový dôchodok na obdobie po skončení služobného pomeru, kedy nejasnosti v degradácii zdravotného stavu colníka môžu vyústiť do stavu invalidity. Potom zásadné zotrvávanie na výklade ustanovenia § 40 takým spôsobom, že iba colník má právo žiadať na preverenie svojho zdravotného stavu, či ešte je alebo už nie je spôsobilý vykonávať službu colníka, nie je spravodlivým riešením situácie colníka, u ktorého sa v dôsledku služobného úrazu a neistých procesov rekonvalescencie, resp. pomaly sa prejavujúcich dôsledkov choroby z povolania znižuje jeho schopnosť vykonávať primerané civilné zamestnanie na alebo pod hranicu 20%, t. j. dochádza k vzniku negatívneho zdravotného stavu.“
+  *Poznámka:* Rozhodnutie sa týka colníka, ktorý bol podľa vtedajšieho znenia § 1 ods. 2 zahrnutý pod pojem policajt (dnes ozbrojený príslušník finančnej správy).
 
 ### § 42
 
