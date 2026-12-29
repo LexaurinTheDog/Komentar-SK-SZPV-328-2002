@@ -214,6 +214,11 @@ Krátke, ale kategorické ustanovenie vylučuje akékoľvek postúpenie (cesiu) 
 
 Paragraf vymedzuje obojstranný katalóg práv a povinností poberateľa dávky. Práva sú stručné — uplatniť nárok a vyžiadať si potvrdenie o ňom —, kým povinnosti sú podrobné a majú predovšetkým informačnú a súčinnostnú povahu: preukazovať rozhodujúce skutočnosti v osemdňovej lehote (odsek 2 písm. a) a b)), podrobiť sa posudzovaniu a opätovnému posudzovaniu zdravotného stavu (písm. c) až e), čo je procesný predpoklad pre sankcie zastavenia výplaty podľa § 105 ods. 9 a 12), dodržiavať liečebný režim a zotrvávať na nahlásenej adrese počas dočasnej neschopnosti (písm. f) a napokon vrátiť neoprávnene alebo v nesprávnej sume prijatú dávku, ak nastala niektorá zo štyroch skutkových situácií vymenovaných v písmene g) — nesplnenie povinnosti, vedomé prijímanie neoprávnene vyplácanej dávky, jej vedomé zapríčinenie inak, alebo zrušenie rozhodnutia o skončení služobného pomeru pri trvajúcej službe. Táto vrátenostná povinnosť je hmotnoprávnym základom, ku ktorému sa procesne viažu lehoty na vymáhanie preplatku podľa § 105 ods. 14 a 15. Odseky 3 a 4 chránia poberateľa pred stratou lehoty pri odovzdaní dokladu na poštovú prepravu alebo jeho odoslaní elektronicky či faxom, s dodatočnou povinnosťou písomného potvrdenia do troch dní — okrem prípadu, keď je dočasná neschopnosť zaznamenaná priamo v systéme elektronického zdravotníctva, kde sa dodatočné písomné potvrdenie nevyžaduje. Odseky 5 a 6, doplnené do zákona v súvislosti so zásadou rovnakého zaobchádzania, garantujú rovnaké postavenie policajtov a policajtiek, profesionálnych vojakov a profesionálnych vojačiek pri výkone sociálneho zabezpečenia a otvárajú im súdnu ochranu, ak sa táto zásada poruší; ide o prejav všeobecného antidiskriminačného rámca premietnutého do osobitného systému sociálneho zabezpečenia ozbrojených zborov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/133/2020](https://obcan.justice.sk/content/public/item/42a3ed4f-e81b-43c0-99c7-438845748eeb) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-133-2020.md)
+  > „Okrem toho postup podľa § 80 ods. 3 až 9 zákona č. 328/2002 Z. z. nie je jediným spôsobom, ako možno zistiť, že poberateľ nedodržiava liečebný režim alebo sa nezdržiava na určenom mieste. Keďže konanie o nemocenskom je konaním o dávke [porov. § 5 písm. b) cit. zák.], vzťahuje sa naň podľa § 84 ods. 1 cit. zák. Správny poriadok. Podľa § 34 ods. 1 Správneho poriadku možno na dokazovanie použiť všetky prostriedky, ktorými možno zistiť skutkový stav. Aj porušenie povinnosti podľa § 113 ods. 2 písm. f) zákona č. 328/2002 Z. z. tak možno v konaní o dávke dokázať akýmkoľvek vhodným spôsobom. Dôkazom takého porušenia tak môže byť aj okolnosť, že poberateľ bol fyzicky navštívený a videný na inom mieste, než na ktorom sa podľa tohto ustanovenia mal zdržiavať.“
+
 ### § 114
 
 **Doslovné znenie:**
@@ -423,6 +428,13 @@ Paragraf preberá civilnoprávnu konštrukciu právnej subjektivity a spôsobilo
 > O dávkach sociálneho zabezpečenia, na ktoré vznikol nárok pred účinnosťou tohto zákona a o ktorých sa do tohto dňa právoplatne nerozhodlo, sa rozhodne podľa doterajších predpisov.
 
 Prvé z prechodných ustanovení rieši klasický intertemporálny problém — dávky, na ktoré vznikol nárok ešte pred 1. júlom 2002 (dňom účinnosti tohto zákona podľa úvodných údajov komentára), ale o ktorých v tento deň ešte nebolo právoplatne rozhodnuté, sa posudzujú výlučne podľa predchádzajúcich predpisov, nie podľa nového zákona. Ide o štandardné pravidlo kontinuity právnych vzťahov, ktoré zabraňuje retroaktívnemu zhoršeniu alebo zlepšeniu postavenia žiadateľa len v dôsledku toho, že jeho konanie sa právoplatne skončilo až po nadobudnutí účinnosti novej právnej úpravy. Nadväzuje naň konkrétnejšie pravidlo § 122 pre nemocenské zabezpečenie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/82/2019](https://obcan.justice.sk/content/public/item/308c3fa4-7d99-4a56-9bf6-c4610dd37019) — 30. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-82-2019.md)
+  > „Podľa právnej vedy teórie štátu a práva vznik nároku sa posudzuje podľa práva platného v čase vzniku nároku. Zákonodarca uvedenú právnu skutočnosť zakotvuje v právnej úprave ustanovenej v právnej norme § 121 zákona č. 328/2002 Z.z. tak, že o dávkach sociálneho zabezpečenia, na ktoré vznikol nárok pred účinnosťou tohto zákona a o ktorých sa do tohto dňa právoplatne nerozhodlo, sa rozhodne podľa doterajších predpisov.“
+  >
+  > „Zákonodarca v právnej norme § 103 ods. 2, zákona č. 328/2002 Z.z. nárok na dávku výsluhového zabezpečenia viaže dňom splnenia podmienok ustanovených týmto zákonom, teda zákonom č. 328/2002 Z.z. Z uvedených dôvodov kasačný súd zastáva zhodný názor ako krajský súd, že žalobca nesplnil hmotnoprávne podmienky podľa zákona č. 328/2002 Z.z. na priznanie odchodného, keďže nárok na priznanie odchodného mu vznikol pred účinnosťou tohto zákona.“
 
 ### § 122
 

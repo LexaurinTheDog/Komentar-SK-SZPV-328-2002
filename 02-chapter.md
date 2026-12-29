@@ -172,6 +172,11 @@ Zmena pomerov poškodeného
 
 Toto ustanovenie rieši dynamiku nárokov na náhradu škody z úrazového zabezpečenia — teda situáciu, keď sa v čase zmenia okolnosti rozhodujúce pre pôvodne priznanú výšku náhrady. Príslušným orgánom na rozhodovanie je nadriadený podľa § 81 ods. 1 písm. a) (v prípade policajtov) a Vojenský úrad sociálneho zabezpečenia podľa § 81 ods. 1 písm. b) (v prípade profesionálnych vojakov), ktorí môžu dávku priznať, zvýšiť, znížiť, zastaviť jej výplatu alebo ju odňať. Odsek 2 taxatívne vymedzuje, čo sa rozumie zmenou pomerov — zmenu miery invalidity premietnutú do výšky invalidného výsluhového dôchodku, zmenu výšky zárobku po skončení služobného pomeru a priznanie predčasného starobného dôchodku. Odsek 3 širokým výpočtom (príjem zo závislej činnosti, z podnikania a inej samostatnej zárobkovej činnosti, z prenájmu, z použitia diela a umeleckého výkonu, z kapitálového majetku) definuje príjem rozhodujúci pre výpočet náhrady za stratu na služobnom plate, pričom odkazuje na základ dane z príjmov fyzických osôb podľa osobitných predpisov. Odseky 4 a 5 zabezpečujú pravidelnú valorizáciu náhrady za stratu na služobnom plate v nadväznosti na rast funkčných platov, platovej tarify a hodnostných platov príslušníkov, aby si táto náhrada zachovávala reálnu hodnotu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/69/2023](https://obcan.justice.sk/content/public/item/3e9d0239-7f38-44b0-b705-4bf9999b2f42) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-69-2023.md)
+  > „Nad rámec uvedeného, najvyšší správny súd vo vzťahu k samotnému určeniu výšky náhrady za stratu na služobnom plate považuje za potrebné uviesť, že aplikácia § 28 ods. 4 a 5 zákona č. 328/2002 Z. z. by nemala spočívať vo výpočte fiktívneho služobného platu, t.j. ako keby žalobca nebol prepustený zo služobného pomeru, naďalej pracoval vo finančnej správe a poberal služobný plat. S poukazom na znenie § 21 ods. 1 veta prvá v spojení s § 28 ods. 5 zákona č. 328/2002 Z. z. sa zvýšenie náhrady za stratu na služobnom plate určuje zo služobného platu, z ktorého sa náhrada reálne priznala a nie z teoretického, respektíve fiktívneho určenia služobného platu.“
+
 ### § 29
 
 **Doslovné znenie:**
@@ -372,6 +377,12 @@ Odchodné
 
 Ustanovenie upravuje odchodné — jednorazovú dávku vyplácanú pri skončení služobného pomeru osobám s dlhšou dobou služby. Odsek 1 vymedzuje okruh oprávnených osôb obdobne ako § 31 pri výsluhovom príspevku (policajti okrem hasičov, hasiči s rozšíreným výpočtom dôvodov zohľadňujúcim špecifiká zboru vrátane možnosti odchodu pri dosiahnutí veku 55 rokov a splnení podmienok výsluhového dôchodku, a profesionálni vojaci). Odsek 2 stanovuje základnú výšku odchodného na polovicu základu podľa § 60 pri minimálne 13-ročnom nepretržitom trvaní služobného pomeru, pričom sa táto suma zvyšuje o ďalšiu polovicu základu za každý ďalší skončený rok služby až do stropu deväťnásobku základu. Odseky 3 a 4 riešia opätovné prijatie do služobného pomeru obdobne ako pri výsluhovom príspevku — pri odstupe medzi jednotlivými služobnými pomermi nárok vzniká znova, ale súhrnná suma za všetky služobné pomery je limitovaná deväťnásobkom základu; pri bezprostrednom nadväzujúcom prijatí odchodné pri predchádzajúcom skončení nepatrí vôbec a doba sa započíta do neskoršieho nároku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/121/2020](https://obcan.justice.sk/content/public/item/06452600-0b10-4449-89b3-354a1c3fb9eb) — 15. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-121-2020.md)
+  > „K 1. máju 2013, kedy nadobudol účinnosť zákon č. 80/ 2013 Z. z. a zmenil sa spôsob výpočtu základu pre výpočet odchodného, tak žalobca ešte nenadobudol žiadne právo, do ktorého by mu zákon č. 80/2013 Z. z. mohol zasiahnuť. V čase nadobudnutia tohto zákona tak ešte (vo vzťahu k žalobcovmu nároku na odchodné) nenastali právne následky podľa predošlej úpravy, preto zákon č. 80/2013 Z. z. pôsobí len nepravo retroaktívne. Upravuje totiž len jednu veličinu pre určenie výšky nároku, ktorý ešte len mal vzniknúť v budúcnosti.“
+  *Poznámka:* Rozhodnutie posudzuje § 33 ods. 2 v znení účinnom ku dňu vzniku služobného pomeru (1. 11. 2009), ktoré vyžadovalo trvanie služobného pomeru aspoň päť rokov; aktuálne znenie vyžaduje nepretržité trvanie najmenej 13 rokov.
+
 ### § 34
 
 **Doslovné znenie:**
@@ -536,6 +547,11 @@ Toto ustanovenie zakladá nárok na invalidný výsluhový dôchodok pre policaj
 
 Ustanovenie stanovuje minimálnu hranicu zníženia schopnosti vykonávať primerané civilné zamestnanie (najmenej 20 % podľa kritérií § 44), pri ktorej vôbec vzniká nárok na invalidný výsluhový dôchodok podľa § 40. Ide teda o prahovú podmienku, ktorá oddeľuje prípady zakladajúce nárok na invalidný výsluhový dôchodok od miernejších zdravotných následkov, ktoré tento nárok nezakladajú.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžso/37/2013](https://obcan.justice.sk/content/public/item/954af19f-1246-4546-a6b7-8a72d2f77d5a) — 15. 4. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-37-2013.md)
+  > „Z porovnania úvodných ustanovení zák. č. 328/2002 Z.z. a zák. č. 461/2003 Z.z. jednoznačne vyplýva vzťah limitovanej subsidiarity (viď § 1 ods. 3 zák. č. 461/2003 Z.z.) bez pripustenia legislatívnej konkurencie (ktorej sa domáha žalobkyňa svojou argumentáciou), pričom zák. č. 328/2002 Z.z. plní úlohu špeciálneho zákona (viď osobitný adresát ako špeciálny subjekt sociálno-právnych vzťahov) vo vzťahu k zák. č. 461/2003 Z.z., ktorý je svojim charakterom všeobecným predpisom. Preto je celkom neopodstatnená argumentácia žalobkyne, keď sa dovoláva v prípade žiadosti o výsluhový invalidný dôchodok, ktorý spadá do špeciálnej oblasti výsluhového zabezpečenia policajtov … a ktorý z tohto dôvodu nie je vôbec regulovaný prostredníctvom právnych noriem zakomponovaných do zák. č. 461/2003 Z.z.“
+
 ### § 43
 
 **Doslovné znenie:**
@@ -581,6 +597,14 @@ Vdovský výsluhový dôchodok
 > c) bol pred dňom smrti poberateľom výsluhového dôchodku alebo invalidného výsluhového dôchodku.
 
 Ustanovenie zakladá nárok vdovy na vdovský výsluhový dôchodok po zomretom policajtovi alebo profesionálnom vojakovi, ktorý bol jej manželom, a to za splnenia jednej z troch alternatívnych podmienok viazaných na osobu zomretého: buď splnil ku dňu úmrtia dobu služby potrebnú pre nárok na výsluhový dôchodok alebo podmienky nároku na invalidný výsluhový dôchodok (písmeno a), alebo zomrel priamo v dôsledku služobného úrazu či choroby z povolania bez ohľadu na dĺžku predchádzajúcej služby (písmeno b), alebo už pred smrťou skutočne poberal výsluhový, resp. invalidný výsluhový dôchodok (písmeno c). Konkrétna výška a trvanie nároku sú upravené v nasledujúcich ustanoveniach (§ 49 a § 50); okruh dôvodov vylučujúcich nárok je upravený v § 48.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/19/2021](https://obcan.justice.sk/content/public/item/0376cf9f-e738-4bc6-90ce-8bb0f62aa47a) — 25. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-19-2021.md)
+  > „Rozhodujúcou skutočnosťou, ktorá zakladá vznik nároku na vdovský dôchodok, je deň smrti občana, po ktorom vzniká nárok na túto dávku.“
+  >
+  > „na základe čoho by žalobkyňa nespĺňala podmienky vzniku nároku na vdovský výsluhový dôchodok podľa § 46 písm. b/ zákona č. 328/2002 Z. z., ktorý nadobudol účinnosť až dňom 01. júla 2002.“
+  *Poznámka:* Prvá veta je citátom z rozsudku NS SR sp. zn. 9So/179/2011, ktorý si kasačný súd osvojil.
 
 ### § 48
 

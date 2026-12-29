@@ -507,6 +507,13 @@ Ustanovenie podrobne upravuje výpočet náhrady za stratu na služobnom plate v
 
 Odsek 3 upravuje osobitnú, obmedzenú náhradu pre osobu, ktorej sa síce služobný pomer skončil zo zdravotných dôvodov v dôsledku služobného úrazu alebo choroby z povolania, no nebola uznaná za invalidnú — náhrada tu nesmie presiahnuť jedenapolnásobok životného minima pre jednu plnoletú fyzickú osobu, čo predstavuje zákonný strop chrániaci štátny rozpočet pred neprimeranými nárokmi v prípadoch miernejšieho zdravotného poškodenia. Odseky 4 a 5 upravujú náhradu pri preložení na inú, nižšie platenú funkciu bez skončenia služobného pomeru — ide o priamy rozdiel medzi pôvodným a novým platom, poskytovaný až do vyrovnania oboch súm. Odsek 6 taxatívne vymenúva okolnosti, ktoré nemajú vplyv na výšku už priznanej náhrady (napríklad zaradenie do zálohy, zníženie hodnosti alebo osobného príplatku, disciplinárne opatrenia), čím sa zabezpečuje stabilita už priznaného nároku bez ohľadu na následné zmeny služobného pomeru z iných dôvodov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/195/2022](https://obcan.justice.sk/content/public/item/96cdb1ba-813e-4b40-b470-690810117e19) — 20. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-195-2022.md)
+  > „Preto možno jednoznačne skonštatovať, že v takýchto prípadoch je rozhodný služobný plat (netto) v čase skončenia služobného pomeru, resp. priemerný služobný plat (netto) za posledné tri kalendárne mesiace služobného pomeru (v zmysle dotknutého zákona účinného od 01. 05. 2013). Čo sa týka sumy invalidného výsluhového dôchodku, ktorá je rozhodná pri posudzovaní nároku, zákonodarca uvedené nespája so žiadnou právnou skutočnosťou, ako to je v prípade služobného platu, to samo o sebe nevylučuje možnosť zohľadňovať zvyšovaný invalidný výsluhový dôchodok, ktorý je každoročne zvyšovaný podľa § 68 zákona č. 328/2002 Z. z.“
+- *NSS SR* [6Ssk/148/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 5. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-148-2022.md)
+  > „Na predmetné ustanovenie … nadväzuje ustanovenie § 28 ods. 4 a 5 zákona č. 328/2002 Z. z., v zmysle ktorého sa zvýšenie náhrady za stratu na služobnom plate určuje zo služobného platu, z ktorého sa náhrada priznala … pričom náhrada za stratu na služobnom plate profesionálneho vojaka, ktorá patrí profesionálnemu vojakovi sa zvyšuje v rovnakom termíne a rovnakým spôsobom, ako sa zvyšujú ich funkčné platy, stupnica platových taríf a hodnostné platy v kalendárnom roku, t.j. vždy k 01. januáru toho ktorého roku.“
+
 ### § 22
 
 **Doslovné znenie:**
@@ -514,6 +521,11 @@ Odsek 3 upravuje osobitnú, obmedzenú náhradu pre osobu, ktorej sa síce služ
 > Náhrada za bolesť a náhrada za sťaženie spoločenského uplatnenia sa poskytuje jednorazovo podľa osobitných predpisov.30)
 
 Ustanovenie odkazuje na osobitné predpisy pri jednorazovom poskytovaní náhrady za bolesť a za sťaženie spoločenského uplatnenia — zákon tak nezavádza vlastný bodovací systém, ale preberá mechanizmus stanovený všeobecnou právnou úpravou odškodňovania bolesti a sťaženia spoločenského uplatnenia, čím sa zabezpečuje jednotnosť posudzovania tejto ujmy naprieč rôznymi oblasťami práva.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/59/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-59-2022.md)
+  > „Náhrada za sťaženie spoločenského uplatnenia je jednorazová peňažná dávka a v danom prípade poskytovaná z osobitného systému úrazového zabezpečenia a vyplácaná príslušným útvarom sociálneho zabezpečenia Ministerstva vnútra Slovenskej republiky (§ 81 ods. 2 písm. a/ v spojení s § 93 a nasl. zákona č. 328/2002 Z.z.). Nakoľko však zákon č. 328/2002 Z.z. bližšie neupravuje otázky týkajúce sa policajtom uplatneného nároku o dávku úrazového zabezpečenia za služobný úraz, tu konkrétne náhradu za sťaženie spoločenského uplatnenia, je nevyhnutné v súlade s § 22 zákona č. 328/2002 Z.z. aplikovať relevantné ustanovenia (všeobecného) zákona č. 437/2004 Z.z. upravujúceho podmienky priznania a poskytovania náhrady za bolesť a náhrady za sťaženie spoločenského uplatnenia, vydávanie lekárskeho posudku o bolestnom a sťažení spoločenského uplatnenia a jeho náležitosti, zásady na hodnotenie bolesti a zásady na hodnotenie sťaženia spoločenského uplatnenia.“
 
 ### § 23
 

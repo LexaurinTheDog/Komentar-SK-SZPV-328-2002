@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [328/2002 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2002/328/)
 
-Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
+Vyťažených bolo 39 judikatúrnych téz z 34 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -19,6 +19,28 @@ Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
 - *NS SR* [9Sžsk/45/2020](judikatura/NS-SR-9Sžsk-45-2020.md) ([plný text](https://www.nsud.sk/data/att/4ce/502285.1e7c51.pdf)) — 26. 5. 2021, rozsudok, citovaná pasáž
   > „Na aplikáciu § 20 ods. 1 písm. a/ zákona č. 328/2002 Z.z. nie je postačujúce, aby bolo ex post preukázané, že uvoľnenie alebo prepustenie zo služobného pomeru mohlo mať svoje príčiny v zdravotných dôvodoch v dôsledku služobného úrazu. Na aplikáciu tohto ustanovenia musí byť preukázané, že policajt bol zo služobného pomeru explicitne prepustený alebo uvoľnený zo zdravotných dôvodov v dôsledku služobného úrazu, čo sa v danom prípade nestalo.“
 
+### [§ 21](01-chapter.md)
+
+- *NSS SR* [7Ssk/195/2022](judikatura/NSS-SR-7Ssk-195-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/96cdb1ba-813e-4b40-b470-690810117e19)) — 20. 12. 2023, rozsudok, citovaná pasáž
+  > „Preto možno jednoznačne skonštatovať, že v takýchto prípadoch je rozhodný služobný plat (netto) v čase skončenia služobného pomeru, resp. priemerný služobný plat (netto) za posledné tri kalendárne mesiace služobného pomeru (v zmysle dotknutého zákona účinného od 01. 05. 2013). Čo sa týka sumy invalidného výsluhového dôchodku, ktorá je rozhodná pri posudzovaní nároku, zákonodarca uvedené nespája so žiadnou právnou skutočnosťou, ako to je v prípade služobného platu, to samo o sebe nevylučuje možnosť zohľadňovať zvyšovaný invalidný výsluhový dôchodok, ktorý je každoročne zvyšovaný podľa § 68 zákona č. 328/2002 Z. z.“
+- *NSS SR* [6Ssk/148/2022](judikatura/NSS-SR-6Ssk-148-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 31. 5. 2023, rozsudok, citovaná pasáž
+  > „Na predmetné ustanovenie … nadväzuje ustanovenie § 28 ods. 4 a 5 zákona č. 328/2002 Z. z., v zmysle ktorého sa zvýšenie náhrady za stratu na služobnom plate určuje zo služobného platu, z ktorého sa náhrada priznala … pričom náhrada za stratu na služobnom plate profesionálneho vojaka, ktorá patrí profesionálnemu vojakovi sa zvyšuje v rovnakom termíne a rovnakým spôsobom, ako sa zvyšujú ich funkčné platy, stupnica platových taríf a hodnostné platy v kalendárnom roku, t.j. vždy k 01. januáru toho ktorého roku.“
+
+### [§ 22](01-chapter.md)
+
+- *NSS SR* [6Ssk/59/2022](judikatura/NSS-SR-6Ssk-59-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 2. 2023, rozsudok, citovaná pasáž
+  > „Náhrada za sťaženie spoločenského uplatnenia je jednorazová peňažná dávka a v danom prípade poskytovaná z osobitného systému úrazového zabezpečenia a vyplácaná príslušným útvarom sociálneho zabezpečenia Ministerstva vnútra Slovenskej republiky (§ 81 ods. 2 písm. a/ v spojení s § 93 a nasl. zákona č. 328/2002 Z.z.). Nakoľko však zákon č. 328/2002 Z.z. bližšie neupravuje otázky týkajúce sa policajtom uplatneného nároku o dávku úrazového zabezpečenia za služobný úraz, tu konkrétne náhradu za sťaženie spoločenského uplatnenia, je nevyhnutné v súlade s § 22 zákona č. 328/2002 Z.z. aplikovať relevantné ustanovenia (všeobecného) zákona č. 437/2004 Z.z. upravujúceho podmienky priznania a poskytovania náhrady za bolesť a náhrady za sťaženie spoločenského uplatnenia, vydávanie lekárskeho posudku o bolestnom a sťažení spoločenského uplatnenia a jeho náležitosti, zásady na hodnotenie bolesti a zásady na hodnotenie sťaženia spoločenského uplatnenia.“
+
+### [§ 28](02-chapter.md)
+
+- *NSS SR* [6Ssk/69/2023](judikatura/NSS-SR-6Ssk-69-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/3e9d0239-7f38-44b0-b705-4bf9999b2f42)) — 30. 4. 2024, rozsudok, citovaná pasáž
+  > „Nad rámec uvedeného, najvyšší správny súd vo vzťahu k samotnému určeniu výšky náhrady za stratu na služobnom plate považuje za potrebné uviesť, že aplikácia § 28 ods. 4 a 5 zákona č. 328/2002 Z. z. by nemala spočívať vo výpočte fiktívneho služobného platu, t.j. ako keby žalobca nebol prepustený zo služobného pomeru, naďalej pracoval vo finančnej správe a poberal služobný plat. S poukazom na znenie § 21 ods. 1 veta prvá v spojení s § 28 ods. 5 zákona č. 328/2002 Z. z. sa zvýšenie náhrady za stratu na služobnom plate určuje zo služobného platu, z ktorého sa náhrada reálne priznala a nie z teoretického, respektíve fiktívneho určenia služobného platu.“
+
+### [§ 33](02-chapter.md)
+
+- *NSS SR* [9Sžsk/121/2020](judikatura/NSS-SR-9Sžsk-121-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/06452600-0b10-4449-89b3-354a1c3fb9eb)) — 15. 12. 2021, rozsudok, citovaná pasáž
+  > „K 1. máju 2013, kedy nadobudol účinnosť zákon č. 80/ 2013 Z. z. a zmenil sa spôsob výpočtu základu pre výpočet odchodného, tak žalobca ešte nenadobudol žiadne právo, do ktorého by mu zákon č. 80/2013 Z. z. mohol zasiahnuť. V čase nadobudnutia tohto zákona tak ešte (vo vzťahu k žalobcovmu nároku na odchodné) nenastali právne následky podľa predošlej úpravy, preto zákon č. 80/2013 Z. z. pôsobí len nepravo retroaktívne. Upravuje totiž len jednu veličinu pre určenie výšky nároku, ktorý ešte len mal vzniknúť v budúcnosti.“
+
 ### [§ 38](02-chapter.md)
 
 - *NSS SR* [6Ssk/66/2025](judikatura/NSS-SR-6Ssk-66-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/424ff427-38e4-477b-945a-5def6ad43145)) — 25. 2. 2026, rozsudok, citovaná pasáž
@@ -26,15 +48,17 @@ Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
 - *NSS SR* [7Ssk/33/2023](judikatura/NSS-SR-7Ssk-33-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d4323f78-9a94-4718-b748-99dd5306c153)) — 28. 2. 2024, rozsudok, citovaná pasáž
   > „Ustanovenie § 38 zákona č. 328/2002 Z. z. však ani do 30. apríla 2013, ani od 1. mája 2013 neviaže nárok na výsluhový dôchodok na dosiahnutie určitého (dôchodkového) veku, ale výlučne na určité trvanie služobného pomeru. Pri zohľadnení predpokladov pre vstup do tohto pomeru mohol policajt podľa predpisov účinných do 30. apríla 2013 získať 15 rokov služobného pomeru približne vo veku 35 až 36 rokov, teda v zásade ani nie v polovici obvyklého profesijného života a spravidla na úplnom vrchole jeho telesných a duševných síl. Nemožno teda povedať, že by predĺženie tejto doby znemožňovalo alebo ohrozovalo možnosť získať aj potrebnú novú dobu služby.“
 
-### [§ 39](02-chapter.md)
+### [§ 42](02-chapter.md)
 
-- *NS SR* [1So/5/2017](judikatura/NS-SR-1So-5-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/cccf769f-a892-4c68-8be1-917121ebb451)) — 11. 9. 2018, rozsudok, citovaná pasáž
-  > „Z ustanovení § 38, § 39 a § 128 ods. 1 zák. č. 328/2002 Z. z. vyplýva, že nemožno stotožňovať dobu pre vznik nároku na výsluhový dôchodok (trvanie služobného pomeru v rozsahu zakladajúcom nárok na výsluhový dôchodok) a spôsob určenia sumy výsluhového dôchodku.“
+- *NS SR* [1Sžso/37/2013](judikatura/NS-SR-1Sžso-37-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/954af19f-1246-4546-a6b7-8a72d2f77d5a)) — 15. 4. 2014, rozsudok, citovaná pasáž
+  > „Z porovnania úvodných ustanovení zák. č. 328/2002 Z.z. a zák. č. 461/2003 Z.z. jednoznačne vyplýva vzťah limitovanej subsidiarity (viď § 1 ods. 3 zák. č. 461/2003 Z.z.) bez pripustenia legislatívnej konkurencie (ktorej sa domáha žalobkyňa svojou argumentáciou), pričom zák. č. 328/2002 Z.z. plní úlohu špeciálneho zákona (viď osobitný adresát ako špeciálny subjekt sociálno-právnych vzťahov) vo vzťahu k zák. č. 461/2003 Z.z., ktorý je svojim charakterom všeobecným predpisom. Preto je celkom neopodstatnená argumentácia žalobkyne, keď sa dovoláva v prípade žiadosti o výsluhový invalidný dôchodok, ktorý spadá do špeciálnej oblasti výsluhového zabezpečenia policajtov … a ktorý z tohto dôvodu nie je vôbec regulovaný prostredníctvom právnych noriem zakomponovaných do zák. č. 461/2003 Z.z.“
 
-### [§ 40](02-chapter.md)
+### [§ 46](02-chapter.md)
 
-- *NS SR* [1Sžso/72/2014](judikatura/NS-SR-1Sžso-72-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/72131433-213b-458e-a89e-21b6385de0c9)) — 31. 5. 2016, rozsudok, citovaná pasáž
-  > „Ako bolo vo vyššie citovanom texte rozsudku naznačené, výklad ustanovenia § 40 ods. 1 zák. č. 328/2002 Z. z. nielenže nevylučuje ale aj logicky viaže nárok na invalidný výsluhový dôchodok na obdobie po skončení služobného pomeru, kedy nejasnosti v degradácii zdravotného stavu colníka môžu vyústiť do stavu invalidity. Potom zásadné zotrvávanie na výklade ustanovenia § 40 takým spôsobom, že iba colník má právo žiadať na preverenie svojho zdravotného stavu, či ešte je alebo už nie je spôsobilý vykonávať službu colníka, nie je spravodlivým riešením situácie colníka, u ktorého sa v dôsledku služobného úrazu a neistých procesov rekonvalescencie, resp. pomaly sa prejavujúcich dôsledkov choroby z povolania znižuje jeho schopnosť vykonávať primerané civilné zamestnanie na alebo pod hranicu 20%, t. j. dochádza k vzniku negatívneho zdravotného stavu.“
+- *NSS SR* [7Sžsk/19/2021](judikatura/NSS-SR-7Sžsk-19-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/0376cf9f-e738-4bc6-90ce-8bb0f62aa47a)) — 25. 10. 2022, rozsudok, citovaná pasáž
+  > „Rozhodujúcou skutočnosťou, ktorá zakladá vznik nároku na vdovský dôchodok, je deň smrti občana, po ktorom vzniká nárok na túto dávku.“
+  >
+  > „na základe čoho by žalobkyňa nespĺňala podmienky vzniku nároku na vdovský výsluhový dôchodok podľa § 46 písm. b/ zákona č. 328/2002 Z. z., ktorý nadobudol účinnosť až dňom 01. júla 2002.“
 
 ### [§ 58](03-chapter.md)
 
@@ -45,6 +69,99 @@ Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
   >
   > „Ak bude sťažovateľovi v budúcnosti doplatený rozdiel, o ktorý bol jeho služobný plat v dôsledku dočasného pozbavenia výkonu štátnej služby skrátený, bude povinnosťou žalovaného započítať mu s poukazom na § 105 ods. 5 zákona č. 328/2002 Z. z. dobu dočasného pozbavenia výkonu štátnej služby do celkovej doby trvania služobného pomeru.“
 
+### [§ 83](04-chapter.md)
+
+- *NSS SR* [6Ssk/101/2025](judikatura/NSS-SR-6Ssk-101-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8e7715fc-3753-488e-aee7-d37748aa270c)) — 27. 5. 2026, rozsudok, citovaná pasáž
+  > „Podľa § 81 ods. 1 písm. b) v spojení s § 83 ods. 1 písm. j) zákona č. 328/2002 Z. z. sa dávka úrazového zabezpečenia priznáva pozostalým (pozn. rodičom) vojaka na ich žiadosť. Ako už bolo skôr uvedené, matka profesionálneho vojaka o predmetnú dávku nepožiadala, pričom žalobca nie je osobou (manžel/ dieťa/rodič), ktorá by o uvedenú dávku bola oprávnenou žiadať s následkom vzniku povinnosti správneho orgánu mu takúto dávku priznať.“
+
+### [§ 84](04-chapter.md)
+
+- *NS SR* [7Sžsk/1/2020](judikatura/NS-SR-7Sžsk-1-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/fe483d19-0313-4e60-aca5-e3e3be715890)) — 29. 7. 2020, uznesenie, citovaná pasáž
+  > „Taktiež žalobcom namietané ustanovenie § 84 ods. 3 zákona č. 328/2002 Z.z. nemožno na prejednávanú vec aplikovať, nakoľko nebolo rozhodnuté vo veci samej, t.j. nebolo rozhodnuté o dávkach alebo službách sociálneho zabezpečenia uvedených v § 83 menovaného zákona. V predmetnej veci žalovaný správny orgán postupom podľa § 84 ods. 1 zákona č. 328/2002 Z.z. v spojení s § 30 ods. 1 písm. f/ Správneho poriadku zastavil konanie z dôvodu, že vo veci začal konať iný príslušný správny orgán.“
+
+### [§ 85](04-chapter.md)
+
+- *NS SR* [1Sžso/37/2013](judikatura/NS-SR-1Sžso-37-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/954af19f-1246-4546-a6b7-8a72d2f77d5a)) — 15. 4. 2014, rozsudok, citovaná pasáž
+  > „Navyše musí Najvyšší súd nesúhlasiť s formuláciou 4. otázky, ktorá presahuje rámec znaleckej činnosti, nakoľko požiadavka na vystavenie lekárskeho posudku znalcom zasahuje v zmysle čl. 2 ods. 2 ústavy do zákonného oprávnenia lekárskej posudkovej činnosti zverenej v zmysle § 85 zák. č. 328/2002 Z.z. konkrétnym úradným osobám.“
+- *NSS SR* [6Ssk/105/2023](judikatura/NSS-SR-6Ssk-105-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/a576d2dd-0a08-4729-9c2b-58942f3d3634)) — 28. 8. 2024, rozsudok, citovaná pasáž
+  > „V správnom konaní je vykonanie dôkazov veľakrát spojené, resp. si vyžaduje osobitné znalosti na to, aby bol správne verifikovaný obsah dôkazu. Aj v konaniach spojených s posúdením zdravotného stavu žalobcu sa vyžadujú na zistenie skutkového stavu osobitné, najmä medicínske znalosti, ktorými sudcovia bežne nedisponujú.“
+  >
+  > „V oblasti posudzovania nároku na dávky výsluhového zabezpečenia predstavuje lekársky posudok základný podklad rozhodnutia na lekárske zachytenie skutkového stavu.“
+
+### [§ 103](04-chapter.md)
+
+- *NS SR* [1Sžso/72/2014](judikatura/NS-SR-1Sžso-72-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/72131433-213b-458e-a89e-21b6385de0c9)) — 31. 5. 2016, rozsudok, citovaná pasáž
+  > „Aj v iných ustanoveniach sa prejavuje vôľa zákonodarcu (systematický výklad) na vznik nároku na rôzne dávky sociálneho zabezpečenia až po skončení služobného pomeru policajta (v prejednávanej veci colník), t. j. v čase, ak sa adresát dávky nachádza v pozícii „civilistu“
+  >
+  > „Preto argumentácia žalovaného, že zák. č. 328/2002 Z. z. vo všeobecnosti pripúšťa vznik dávky iba v čase, ak osoba vykonáva funkciu colníka, nie je správna.“
+
+### [§ 113](05-chapter.md)
+
+- *NSS SR* [9Sžsk/133/2020](judikatura/NSS-SR-9Sžsk-133-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/42a3ed4f-e81b-43c0-99c7-438845748eeb)) — 23. 2. 2022, rozsudok, citovaná pasáž
+  > „Okrem toho postup podľa § 80 ods. 3 až 9 zákona č. 328/2002 Z. z. nie je jediným spôsobom, ako možno zistiť, že poberateľ nedodržiava liečebný režim alebo sa nezdržiava na určenom mieste. Keďže konanie o nemocenskom je konaním o dávke [porov. § 5 písm. b) cit. zák.], vzťahuje sa naň podľa § 84 ods. 1 cit. zák. Správny poriadok. Podľa § 34 ods. 1 Správneho poriadku možno na dokazovanie použiť všetky prostriedky, ktorými možno zistiť skutkový stav. Aj porušenie povinnosti podľa § 113 ods. 2 písm. f) zákona č. 328/2002 Z. z. tak možno v konaní o dávke dokázať akýmkoľvek vhodným spôsobom. Dôkazom takého porušenia tak môže byť aj okolnosť, že poberateľ bol fyzicky navštívený a videný na inom mieste, než na ktorom sa podľa tohto ustanovenia mal zdržiavať.“
+
+### [§ 121](05-chapter.md)
+
+- *NS SR* [7Sžsk/82/2019](judikatura/NS-SR-7Sžsk-82-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/308c3fa4-7d99-4a56-9bf6-c4610dd37019)) — 30. 9. 2020, rozsudok, citovaná pasáž
+  > „Podľa právnej vedy teórie štátu a práva vznik nároku sa posudzuje podľa práva platného v čase vzniku nároku. Zákonodarca uvedenú právnu skutočnosť zakotvuje v právnej úprave ustanovenej v právnej norme § 121 zákona č. 328/2002 Z.z. tak, že o dávkach sociálneho zabezpečenia, na ktoré vznikol nárok pred účinnosťou tohto zákona a o ktorých sa do tohto dňa právoplatne nerozhodlo, sa rozhodne podľa doterajších predpisov.“
+  >
+  > „Zákonodarca v právnej norme § 103 ods. 2, zákona č. 328/2002 Z.z. nárok na dávku výsluhového zabezpečenia viaže dňom splnenia podmienok ustanovených týmto zákonom, teda zákonom č. 328/2002 Z.z. Z uvedených dôvodov kasačný súd zastáva zhodný názor ako krajský súd, že žalobca nesplnil hmotnoprávne podmienky podľa zákona č. 328/2002 Z.z. na priznanie odchodného, keďže nárok na priznanie odchodného mu vznikol pred účinnosťou tohto zákona.“
+
+### [§ 123](05-chapter.md)
+
+- *NS SR* [9So/144/2016](judikatura/NS-SR-9So-144-2016.md) ([plný text](https://www.nsud.sk/data/att/c8f/645251.7807c0.pdf)) — 25. 4. 2018, rozsudok, citovaná pasáž
+  > „Je nesporné, že navrhovateľ reálne odslúžil 25 rokov, 4 mesiace a 3 dni, pričom na účely výpočtu výšky výsluhového dôchodku mu VÚSZ podľa § 123 ods. 2 písm. a) zákona č. 328/2002 Z. z. vykonal dopočet doby výkonu služby o polovicu doby chýbajúcej do dosiahnutia 30 rokov služby, teda mu započítal 27 ukončených rokov služby. Odvolací súd je toho názoru, že odporkyňa postupovala pri výpočte starobného dôchodku navrhovateľa správne, keď mu starobný dôchodok krátila o dobu služby zhodnotenú na určenie výsluhového dôchodku a touto dobou nebolo 25 rokov, ale 27 ukončených rokov služby.“
+
+### [§ 125](06-chapter.md)
+
+- *NS SR* [9Sžsk/101/2020](judikatura/NS-SR-9Sžsk-101-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/62121334-5457-433e-aa7d-d0d6ea848e4c)) — 24. 3. 2021, rozsudok, citovaná pasáž
+  > „Hoci sa tieto starobné dôchodky v zmysle § 91 ods. 1 zákona č. 114/1998 Z. z. a následne § 125 ods. 1 zákona č. 328/2002 Z. z. považujú za výsluhové dôchodky, nejde o rýdzo výsluhové dôchodky, pre priznávanie ktorých je relevantná jedine doba služobného pomeru. Preto je potrebné odlišovať, či sa valorizuje výsluhový dôchodok alebo starobný dôchodok, ktorý sa za výsluhový dôchodok iba považuje.“
+- *NS SR* [7Sžsk/75/2019](judikatura/NS-SR-7Sžsk-75-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/860887c0-9177-44dc-8411-c304da890e34)) — 21. 4. 2020, rozsudok, citovaná pasáž
+  > „Právnu úpravu ustanovenú v § 125 tohto zákona treba aplikovať na základe jej výkladu v kontexte s účelom a vôľou zákonodarcu v tejto právnej úprave ustanovenej v odseku 1/ až 5/. Zákonodarca v uvedenej právnej úprave ako podmienku jej aplikácie okrem ďalších podmienok ustanovuje, že nárok na starobný dôchodok policajta trvá ku dňu účinnosti tohto zákona a k tomuto dňu sú vyplácané orgánom sociálneho zabezpečenia ministerstva“
+
+### [§ 126](06-chapter.md)
+
+- *NSS SR* [7Ssk/37/2023](judikatura/NSS-SR-7Ssk-37-2023.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 31. 7. 2024, rozsudok, citovaná pasáž
+  > „Okrem toho však podľa už citovaného … sa invalidný dôchodok žalobcu od 1. júla 2002 považuje za invalidný výsluhový dôchodok. To okrem iného znamená, že tam, kde uvedený zákon spája určité nároky s poberaním invalidného výsluhového dôchodku, budú rovnaké právne následky spojené aj so žalobcovým invalidným dôchodkom. Takými ustanoveniami sú najmä ustanovenia § 58 ods. 4 zákona č. 328/2002 Z. z., podľa ktorého sa doba trvania nároku na invalidný dôchodok hodnotí ako doba služby pre vznik nároku na výsluhový dôchodok v zmysle § 38 cit. zák.“
+
+### [§ 143a](06-chapter.md)
+
+- *NS SR* [2Komp/1/2019](judikatura/NS-SR-2Komp-1-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/5130361b-0fc3-4ed2-acf0-989cbac1076b)) — 26. 9. 2019, rozsudok, citovaná pasáž
+  > „Potom pre Najvyšší súd aj z tohto textu ustanovenia (opätovne sa dáva do pozornosti slovné spojenie „sa na sociálne zabezpečenie policajtov a vojakov nepoužijú“) vyplýva jednoznačný záver, že zákonodarca nesledoval zrušenie časti zákona č. 100/1988 Zb. výslovne vymedzenej ustanoveniami §§ 130 až 145, ale naopak ich aplikáciu nepripustil na sociálne zabezpečenie policajtov a vojakov v zmysle dotknutého zákona, t. j. zákona č. 328/2002 Z. z., pričom rozsah sociálneho zabezpečenia dotknutý citovaným prechodným ustanovením zákonodarca na účely uvedeného zákona č. 328/2002 Z. z. vymedzil prostredníctvom ustanovenia § 1 ods. 1 zákona č. 328/2002 Z. z.“
+- *NSS SR* [7Ssk/80/2025](judikatura/NSS-SR-7Ssk-80-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/d49471bf-9000-4d43-bfa2-7fa8829d678a)) — 28. 1. 2026, rozsudok, citovaná pasáž
+  > „K námietke, že správny súd si nesprávne vyložil § 143a zákona č. 328/2002 Z. z. a § 173i zákona č. 100/1988 Zb., kasačný súd poukazuje na rozsudok NS SR sp. zn. 9Sžsk/1/2019, vydaný vo veci totožnej žiadosti totožného žalobcu, podľa ktorého kompetencia príslušných orgánov (v danom prípade Generálneho riaditeľstva väzenskej a justičnej stráže) rozhodnúť o sociálnom zabezpečení príslušníkov zborov nápravnej výchovy (Zboru väzenskej a justičnej stráže), teda aj o nároku na starobný dôchodok, nie je v danom prípade ustanovením § 143a bod 1 zákona č. 328/2002 Z. z. dotknutá, keďže žalobca nebol od vzniku nároku na starobný dôchodok nepretržite zamestnaný k 31. decembru 2003, ako to predpokladá ustanovenie § 261 ods. 1 zákona č. 461/2003 Z. z.“
+
+### [§ 143c](06-chapter.md)
+
+- *NS SR* [7Sžsk/110/2018](judikatura/NS-SR-7Sžsk-110-2018.md) ([plný text](https://www.nsud.sk/data/att/70f/517241.2c05f6.pdf)) — 18. 12. 2019, rozsudok, citovaná pasáž
+  > „V súlade s právnou úpravou ustanovenou v § 81 ods. 1 zákona č. 461/2003 Z. z. v spojení s § 143c ods. 5 zákona č. 328/2002 Z. z. dňom úpravy výplaty dôchodkových dávok pre súbeh ich nárokov zaniká nárok na dôchodkovú dávku, ktorá sa nevypláca. V danom prípade žalobkyni zaniklo právo na výplatu invalidného dôchodku, pretože bol nižší ako starobný dôchodok priznaný jej Sociálnou poisťovňou.“
+
+### [§ 143h](06-chapter.md)
+
+- *NSS SR* [6Ssk/45/2022](judikatura/NSS-SR-6Ssk-45-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 29. 6. 2023, rozsudok, citovaná pasáž
+  > „Prechodné ustanovenie § 143h ods. 1 zákona č. 328/2002 Z. z. jasne upravuje tak otázku nároku na výsluhový dôchodok, ktorý podľa § 38 vznikne od 01. januára 2008 a tiež otázku nároku na výplatu výsluhového dôchodku, ktorý vznikne odo dňa podania žiadosti, najskôr však od 01. januára 2008.“
+  >
+  > „keďže samotné ustanovenie § 143h ods. 1 zákona č. 328/2002 Z. z. jasne stanovuje časové hľadisko vzniku nároku na výplatu výsluhového dôchodku. V tomto prípade okamih vzniku nároku na výplatu výsluhového dôchodku teda určoval sám zákon mimo dispozičnej sféry žalobcu.“
+- *NS SR* [7Sžsk/62/2018](judikatura/NS-SR-7Sžsk-62-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/a9c8b121-9a5f-4ec5-8c51-dc927856f580)) — 26. 2. 2020, rozsudok, citovaná pasáž
+  > „Dňa 01. januára 2008 nadobudol účinnosť zákon č. 519/2007 Z.z., ktorým sa menil a doplnil zák. č. 328/2002 Z.z. o prechodné ustanovenie § 143h, keď úmyslom zákonodarcu bolo, aby pri dosiahnutí vekovej hranice stanovenej pre vznik nároku na starobný dôchodok podľa všeobecných predpisov v sociálnom poistení bol výsluhový dôchodok policajta ustanovený tak, aby nedošlo k poškodeniu poberateľa tohto dôchodku v porovnaní s občanmi, ktorí získajú nárok na starobný dôchodok podľa všeobecných predpisov o sociálnom poistení“
+  >
+  > „Aplikácia ustanovenia § 143h ods. 3 zák. č. 328/2002 Z.z. sa neviaže na podmienku priznania starobného dôchodku Sociálnou poisťovňou konkrétnemu poistencovi. Nárok na dôchodok vznikne poistencovi najskôr dovŕšením dôchodkového veku.“
+
+### [§ 143aa](07-chapter.md)
+
+- *NSS SR* [6Ssk/7/2023](judikatura/NSS-SR-6Ssk-7-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d2b2116a-b263-43c1-8c2e-49ca595f9c06)) — 30. 8. 2023, rozsudok, citovaná pasáž
+  > „Posudzovanie tohto konfliktu intertemporality by sa malo riadiť hľadiskom proporcionality a malo by viesť k záveru o takom spôsobe legislatívneho riešenia časového stretu právnych úprav, ktoré by nenarušilo princíp právnej istoty, ako ani princíp rovnosti, ale ich primeraným spôsobom vyvažovalo (pozri napríklad nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 25/05). V individuálnej rovine, teda v kontexte na tu prejednávaný prípad vo vzťahu k žalobkyni prechodné ustanovenia § 143aa, § 143ab a § 143ac sú odrazom primeraného a postupného realizovania zmien zavedených zákonom č. 80/2013 Z. z.“
+
+### [§ 143ab](07-chapter.md)
+
+- *NSS SR* [6Ssk/7/2023](judikatura/NSS-SR-6Ssk-7-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d2b2116a-b263-43c1-8c2e-49ca595f9c06)) — 30. 8. 2023, rozsudok, citovaná pasáž
+  > „K žalobkyňou namietanému retroaktívnemu pôsobeniu zákona č. 80/2013 Z. z., ktorý mal spätne a negatívne ovplyvniť jej postavenie čo do nárokov výsluhového zabezpečenia najvyšší správny súd uvádza, že podmienky vzniku nároku policajta na dávku výsluhového zabezpečenia sa posudzujú až po skončení služobného pomeru a podľa právnych predpisov účinných v čase tohto skončenia. Akékoľvek právne vzťahy, ktoré mohli vzniknúť žalobkyni zo zákona č. 328/2002 Z. z., teda aj nárok na výsluhový dôchodok, spôsob určenia základu na jeho výpočet, ako aj spôsob výpočtu sumy výsluhového dôchodku, vznikli žalobkyni až podľa zákona č. 328/2002 Z. z. účinného ku dňu skončenia služobného pomeru.“
+
+### [§ 39](02-chapter.md)
+
+- *NS SR* [1So/5/2017](judikatura/NS-SR-1So-5-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/cccf769f-a892-4c68-8be1-917121ebb451)) — 11. 9. 2018, rozsudok, citovaná pasáž
+  > „Z ustanovení § 38, § 39 a § 128 ods. 1 zák. č. 328/2002 Z. z. vyplýva, že nemožno stotožňovať dobu pre vznik nároku na výsluhový dôchodok (trvanie služobného pomeru v rozsahu zakladajúcom nárok na výsluhový dôchodok) a spôsob určenia sumy výsluhového dôchodku.“
+
 ### [§ 68](03-chapter.md)
 
 - *NSS SR* [7Ssk/64/2025](judikatura/NSS-SR-7Ssk-64-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 25. 11. 2025, rozsudok, citovaná pasáž
@@ -54,16 +171,6 @@ Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
   >
   > „Zákonodarca môže pri posudzovaní nákladov na valorizáciu výsluhových dôchodkov posudzovať ekonomickú únosnosť takého opatrenia vzhľadom na možnosti štátu, môže prihliadnuť aj na celkovú úroveň (výšku) zabezpečenia výsluhovou dávkou a nemusí upraviť valorizáciu výsluhových dávok spôsobom obdobným valorizácii starobných dôchodkov.“
 
-### [§ 84](04-chapter.md)
-
-- *NS SR* [7Sžsk/1/2020](judikatura/NS-SR-7Sžsk-1-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/fe483d19-0313-4e60-aca5-e3e3be715890)) — 29. 7. 2020, uznesenie, citovaná pasáž
-  > „Taktiež žalobcom namietané ustanovenie § 84 ods. 3 zákona č. 328/2002 Z.z. nemožno na prejednávanú vec aplikovať, nakoľko nebolo rozhodnuté vo veci samej, t.j. nebolo rozhodnuté o dávkach alebo službách sociálneho zabezpečenia uvedených v § 83 menovaného zákona. V predmetnej veci žalovaný správny orgán postupom podľa § 84 ods. 1 zákona č. 328/2002 Z.z. v spojení s § 30 ods. 1 písm. f/ Správneho poriadku zastavil konanie z dôvodu, že vo veci začal konať iný príslušný správny orgán.“
-
-### [§ 123](05-chapter.md)
-
-- *NS SR* [9So/144/2016](judikatura/NS-SR-9So-144-2016.md) ([plný text](https://www.nsud.sk/data/att/c8f/645251.7807c0.pdf)) — 25. 4. 2018, rozsudok, citovaná pasáž
-  > „Je nesporné, že navrhovateľ reálne odslúžil 25 rokov, 4 mesiace a 3 dni, pričom na účely výpočtu výšky výsluhového dôchodku mu VÚSZ podľa § 123 ods. 2 písm. a) zákona č. 328/2002 Z. z. vykonal dopočet doby výkonu služby o polovicu doby chýbajúcej do dosiahnutia 30 rokov služby, teda mu započítal 27 ukončených rokov služby. Odvolací súd je toho názoru, že odporkyňa postupovala pri výpočte starobného dôchodku navrhovateľa správne, keď mu starobný dôchodok krátila o dobu služby zhodnotenú na určenie výsluhového dôchodku a touto dobou nebolo 25 rokov, ale 27 ukončených rokov služby.“
-
 ### [§ 124](05-chapter.md)
 
 - *NSS SR* [6Ssk/61/2024](judikatura/NSS-SR-6Ssk-61-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/a0149546-d823-4627-954e-8f855d4852ac)) — 29. 5. 2025, rozsudok, citovaná pasáž
@@ -71,12 +178,10 @@ Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
 - *NS SR* [1So/38/2016](judikatura/NS-SR-1So-38-2016.md) ([plný text](https://www.nsud.sk/data/att/3e3/686025.e9ddf9.pdf)) — 7. 11. 2017, rozsudok, citovaná pasáž
   > „Z dôvodovej správy k zákonu č. 222/2003 Z.z., vyplýva, že právna úprava mala zabezpečiť, aby od dovŕšenia dôchodkového veku podľa všeobecných predpisov o sociálnom zabezpečení (poistení) výsluhový dôchodok i dávky výsluhového zabezpečenia považované za výsluhový dôchodok podľa § 124 zák. č. 328/2002 Z.z. (t.j. aj príspevky za službu, na ktoré vznikol nárok podľa § 119 až 122 zák. č. 410/1991 Zb., a ktoré sa považujú za výsluhový dôchodok) plnili funkciu starobného dôchodku z osobitného systému sociálneho poistenia (zabezpečenia) vo výške primeranej dobe trvania služobného pomeru ako dávka sociálneho zabezpečenia existujúca či už samostatne alebo popri starobnom dôchodku, na ktorý vznikne nárok dovŕšením dôchodkového veku podľa všeobecných predpisov o sociálnom zabezpečení (poistení).“
 
-### [§ 125](06-chapter.md)
+### [§ 40](02-chapter.md)
 
-- *NS SR* [9Sžsk/101/2020](judikatura/NS-SR-9Sžsk-101-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/62121334-5457-433e-aa7d-d0d6ea848e4c)) — 24. 3. 2021, rozsudok, citovaná pasáž
-  > „Hoci sa tieto starobné dôchodky v zmysle § 91 ods. 1 zákona č. 114/1998 Z. z. a následne § 125 ods. 1 zákona č. 328/2002 Z. z. považujú za výsluhové dôchodky, nejde o rýdzo výsluhové dôchodky, pre priznávanie ktorých je relevantná jedine doba služobného pomeru. Preto je potrebné odlišovať, či sa valorizuje výsluhový dôchodok alebo starobný dôchodok, ktorý sa za výsluhový dôchodok iba považuje.“
-- *NS SR* [7Sžsk/75/2019](judikatura/NS-SR-7Sžsk-75-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/860887c0-9177-44dc-8411-c304da890e34)) — 21. 4. 2020, rozsudok, citovaná pasáž
-  > „Právnu úpravu ustanovenú v § 125 tohto zákona treba aplikovať na základe jej výkladu v kontexte s účelom a vôľou zákonodarcu v tejto právnej úprave ustanovenej v odseku 1/ až 5/. Zákonodarca v uvedenej právnej úprave ako podmienku jej aplikácie okrem ďalších podmienok ustanovuje, že nárok na starobný dôchodok policajta trvá ku dňu účinnosti tohto zákona a k tomuto dňu sú vyplácané orgánom sociálneho zabezpečenia ministerstva“
+- *NS SR* [1Sžso/72/2014](judikatura/NS-SR-1Sžso-72-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/72131433-213b-458e-a89e-21b6385de0c9)) — 31. 5. 2016, rozsudok, citovaná pasáž
+  > „Ako bolo vo vyššie citovanom texte rozsudku naznačené, výklad ustanovenia § 40 ods. 1 zák. č. 328/2002 Z. z. nielenže nevylučuje ale aj logicky viaže nárok na invalidný výsluhový dôchodok na obdobie po skončení služobného pomeru, kedy nejasnosti v degradácii zdravotného stavu colníka môžu vyústiť do stavu invalidity. Potom zásadné zotrvávanie na výklade ustanovenia § 40 takým spôsobom, že iba colník má právo žiadať na preverenie svojho zdravotného stavu, či ešte je alebo už nie je spôsobilý vykonávať službu colníka, nie je spravodlivým riešením situácie colníka, u ktorého sa v dôsledku služobného úrazu a neistých procesov rekonvalescencie, resp. pomaly sa prejavujúcich dôsledkov choroby z povolania znižuje jeho schopnosť vykonávať primerané civilné zamestnanie na alebo pod hranicu 20%, t. j. dochádza k vzniku negatívneho zdravotného stavu.“
 
 ### [§ 137](06-chapter.md)
 
@@ -84,15 +189,3 @@ Vyťažených bolo 21 judikatúrnych téz z 20 miestnych rozhodnutí.
   > „Kasačný súd k prvej sťažnostnej námietke uvádza, že žalobcovi bol po skončení služobného pomeru síce priznaný výsluhový príspevok podľa § 33 ods. 1 písm. b) zákona č. 76/1959 Zb. po dobu dvoch rokov, avšak tento výsluhový príspevok nemožno považovať za dávku výsluhového zabezpečenia na účely ustanovenia § 137 ods. 3 zákona č. 328/2002 Z. z. Vyplýva to priamo z ustanovenia § 60 ods. 2 a § 255 ods. 5 zákona č. 461/2003 Z. z., v ktorých výsluhový príspevok uvedený nie je. Za dávku výsluhového zabezpečenia na účely § 137 ods. 3 zákona č. 328/2002 Z. z. možno považovať len výsluhový príspevok priznaný podľa § 33 ods. 1 písm. c) zákona č. 79/1959 Zb., ktorý sa v zmysle § 89 ods. 3 zákona č. 114/1998 Z. z., resp. § 125 ods. 13 zákona č. 328/2002 Z. z. považuje za výsluhový príspevok.“
 - *NS SR* [7Sžsk/75/2019](judikatura/NS-SR-7Sžsk-75-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/860887c0-9177-44dc-8411-c304da890e34)) — 21. 4. 2020, rozsudok, citovaná pasáž
   > „Zákonodarca v právnej úprave v § 137 ods. 1 zákona č. 328/2002 Z. z. ustanovuje podmienky na priznanie dávky výsluhového zabezpečenia podľa § 38 (výsluhový dôchodok) alebo § 40 (invalidný výsluhový dôchodok) policajtovi, a to: trvanie služobného pomeru viac ako 15 rokov a pri skončení služobného pomeru nesplnil podmienky priznania dávky výsluhového zabezpečenia podľa doterajších predpisov, ktorý upravoval sociálne zabezpečenie policajtov pred účinnosťou zákona 328/2002 Z. z. Z obsahu uvedenej právnej úpravy vyplýva vôľa zákonodarcu, že obe zákonné podmienky musia byť splnené súčasne.“
-
-### [§ 143a](06-chapter.md)
-
-- *NS SR* [2Komp/1/2019](judikatura/NS-SR-2Komp-1-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/5130361b-0fc3-4ed2-acf0-989cbac1076b)) — 26. 9. 2019, rozsudok, citovaná pasáž
-  > „Potom pre Najvyšší súd aj z tohto textu ustanovenia (opätovne sa dáva do pozornosti slovné spojenie „sa na sociálne zabezpečenie policajtov a vojakov nepoužijú“) vyplýva jednoznačný záver, že zákonodarca nesledoval zrušenie časti zákona č. 100/1988 Zb. výslovne vymedzenej ustanoveniami §§ 130 až 145, ale naopak ich aplikáciu nepripustil na sociálne zabezpečenie policajtov a vojakov v zmysle dotknutého zákona, t. j. zákona č. 328/2002 Z. z., pričom rozsah sociálneho zabezpečenia dotknutý citovaným prechodným ustanovením zákonodarca na účely uvedeného zákona č. 328/2002 Z. z. vymedzil prostredníctvom ustanovenia § 1 ods. 1 zákona č. 328/2002 Z. z.“
-- *NSS SR* [7Ssk/80/2025](judikatura/NSS-SR-7Ssk-80-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/d49471bf-9000-4d43-bfa2-7fa8829d678a)) — 28. 1. 2026, rozsudok, citovaná pasáž
-  > „K námietke, že správny súd si nesprávne vyložil § 143a zákona č. 328/2002 Z. z. a § 173i zákona č. 100/1988 Zb., kasačný súd poukazuje na rozsudok NS SR sp. zn. 9Sžsk/1/2019, vydaný vo veci totožnej žiadosti totožného žalobcu, podľa ktorého kompetencia príslušných orgánov (v danom prípade Generálneho riaditeľstva väzenskej a justičnej stráže) rozhodnúť o sociálnom zabezpečení príslušníkov zborov nápravnej výchovy (Zboru väzenskej a justičnej stráže), teda aj o nároku na starobný dôchodok, nie je v danom prípade ustanovením § 143a bod 1 zákona č. 328/2002 Z. z. dotknutá, keďže žalobca nebol od vzniku nároku na starobný dôchodok nepretržite zamestnaný k 31. decembru 2003, ako to predpokladá ustanovenie § 261 ods. 1 zákona č. 461/2003 Z. z.“
-
-### [§ 143aa](07-chapter.md)
-
-- *NSS SR* [6Ssk/7/2023](judikatura/NSS-SR-6Ssk-7-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d2b2116a-b263-43c1-8c2e-49ca595f9c06)) — 30. 8. 2023, rozsudok, citovaná pasáž
-  > „Posudzovanie tohto konfliktu intertemporality by sa malo riadiť hľadiskom proporcionality a malo by viesť k záveru o takom spôsobe legislatívneho riešenia časového stretu právnych úprav, ktoré by nenarušilo princíp právnej istoty, ako ani princíp rovnosti, ale ich primeraným spôsobom vyvažovalo (pozri napríklad nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 25/05). V individuálnej rovine, teda v kontexte na tu prejednávaný prípad vo vzťahu k žalobkyni prechodné ustanovenia § 143aa, § 143ab a § 143ac sú odrazom primeraného a postupného realizovania zmien zavedených zákonom č. 80/2013 Z. z.“
