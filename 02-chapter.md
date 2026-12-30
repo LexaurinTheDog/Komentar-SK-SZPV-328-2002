@@ -161,6 +161,13 @@ Ide o splnomocňovacie ustanovenie, ktorým zákon poveruje ministra upraviť vo
 
 Zmena pomerov poškodeného
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/41/2023](https://obcan.justice.sk/content/public/item/aad190e2-00e3-4f70-8643-9192737cdd8d) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-41-2023.md)
+  > „Záver o príslušnosti či právomoci iného orgánu nevyplýva ani zo smernice č. 21/2024, takže možno ponechať bez hlbšieho rozboru otázku, či by vôbec táto smernica (ako“
+  >
+  > „podzákonný právny akt, vydaný podľa § 27 zákona č. 328/2002 Z. z.) mohla modifikovať ustanovenia o príslušnosti (právomoci) upravené v zákone.“
+
 ### § 28
 
 **Doslovné znenie:**

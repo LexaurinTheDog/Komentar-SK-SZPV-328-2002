@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (SZPV-328-2002)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 43 rozhodnutí, 49 citácií pri 36 z 188 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 44 rozhodnutí, 53 citácií pri 40 z 188 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -24,7 +24,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 43 rozhodnutí,
 | NS SR | [9Sžsk/101/2020](NS-SR-9Sžsk-101-2020.md) | 24. 3. 2021 | rozsudok | § 125 | [NS-SR-9Sžsk-101-2020.md](NS-SR-9Sžsk-101-2020.md) |
 | NS SR | [9Sžsk/45/2020](NS-SR-9Sžsk-45-2020.md) | 26. 5. 2021 | rozsudok | § 20 | [NS-SR-9Sžsk-45-2020.md](NS-SR-9Sžsk-45-2020.md) |
 | NS SR | [9Sžsk/97/2017](NS-SR-9Sžsk-97-2017.md) | 26. 9. 2018 | rozsudok | § 58 | [NS-SR-9Sžsk-97-2017.md](NS-SR-9Sžsk-97-2017.md) |
-| NSS SR | [6Ssk/101/2025](NSS-SR-6Ssk-101-2025.md) | 27. 5. 2026 | rozsudok | § 83 | [NSS-SR-6Ssk-101-2025.md](NSS-SR-6Ssk-101-2025.md) |
+| NSS SR | [6Ssk/101/2025](NSS-SR-6Ssk-101-2025.md) | 27. 5. 2026 | rozsudok | § 83; § 111 | [NSS-SR-6Ssk-101-2025.md](NSS-SR-6Ssk-101-2025.md) |
 | NSS SR | [6Ssk/105/2023](NSS-SR-6Ssk-105-2023.md) | 28. 8. 2024 | rozsudok | § 85 | [NSS-SR-6Ssk-105-2023.md](NSS-SR-6Ssk-105-2023.md) |
 | NSS SR | [6Ssk/148/2022](NSS-SR-6Ssk-148-2022.md) | 31. 5. 2023 | rozsudok | § 21 | [NSS-SR-6Ssk-148-2022.md](NSS-SR-6Ssk-148-2022.md) |
 | NSS SR | [6Ssk/158/2023](NSS-SR-6Ssk-158-2023.md) | 29. 5. 2024 | rozsudok | § 66 | [NSS-SR-6Ssk-158-2023.md](NSS-SR-6Ssk-158-2023.md) |
@@ -37,12 +37,13 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 43 rozhodnutí,
 | NSS SR | [6Ssk/69/2023](NSS-SR-6Ssk-69-2023.md) | 30. 4. 2024 | rozsudok | § 28 | [NSS-SR-6Ssk-69-2023.md](NSS-SR-6Ssk-69-2023.md) |
 | NSS SR | [6Ssk/7/2023](NSS-SR-6Ssk-7-2023.md) | 30. 8. 2023 | rozsudok | § 143aa; § 143ab | [NSS-SR-6Ssk-7-2023.md](NSS-SR-6Ssk-7-2023.md) |
 | NSS SR | [6Ssk/73/2023](NSS-SR-6Ssk-73-2023.md) | 22. 2. 2024 | rozsudok | § 58 | [NSS-SR-6Ssk-73-2023.md](NSS-SR-6Ssk-73-2023.md) |
+| NSS SR | [7Ssk/119/2023](NSS-SR-7Ssk-119-2023.md) | 15. 8. 2024 | rozsudok | § 67 | [NSS-SR-7Ssk-119-2023.md](NSS-SR-7Ssk-119-2023.md) |
 | NSS SR | [7Ssk/194/2022](NSS-SR-7Ssk-194-2022.md) | 20. 12. 2023 | rozsudok | § 24 | [NSS-SR-7Ssk-194-2022.md](NSS-SR-7Ssk-194-2022.md) |
 | NSS SR | [7Ssk/195/2022](NSS-SR-7Ssk-195-2022.md) | 20. 12. 2023 | rozsudok | § 21 | [NSS-SR-7Ssk-195-2022.md](NSS-SR-7Ssk-195-2022.md) |
 | NSS SR | [7Ssk/33/2023](NSS-SR-7Ssk-33-2023.md) | 28. 2. 2024 | rozsudok | § 38 | [NSS-SR-7Ssk-33-2023.md](NSS-SR-7Ssk-33-2023.md) |
 | NSS SR | [7Ssk/37/2023](NSS-SR-7Ssk-37-2023.md) | 31. 7. 2024 | rozsudok | § 126 | [NSS-SR-7Ssk-37-2023.md](NSS-SR-7Ssk-37-2023.md) |
-| NSS SR | [7Ssk/4/2023](NSS-SR-7Ssk-4-2023.md) | 28. 2. 2024 | rozsudok | § 143z | [NSS-SR-7Ssk-4-2023.md](NSS-SR-7Ssk-4-2023.md) |
-| NSS SR | [7Ssk/41/2023](NSS-SR-7Ssk-41-2023.md) | 30. 4. 2024 | rozsudok | § 24 | [NSS-SR-7Ssk-41-2023.md](NSS-SR-7Ssk-41-2023.md) |
+| NSS SR | [7Ssk/4/2023](NSS-SR-7Ssk-4-2023.md) | 28. 2. 2024 | rozsudok | § 143z; § 120 | [NSS-SR-7Ssk-4-2023.md](NSS-SR-7Ssk-4-2023.md) |
+| NSS SR | [7Ssk/41/2023](NSS-SR-7Ssk-41-2023.md) | 30. 4. 2024 | rozsudok | § 24; § 27 | [NSS-SR-7Ssk-41-2023.md](NSS-SR-7Ssk-41-2023.md) |
 | NSS SR | [7Ssk/64/2025](NSS-SR-7Ssk-64-2025.md) | 25. 11. 2025 | rozsudok | § 68 | [NSS-SR-7Ssk-64-2025.md](NSS-SR-7Ssk-64-2025.md) |
 | NSS SR | [7Ssk/80/2025](NSS-SR-7Ssk-80-2025.md) | 28. 1. 2026 | rozsudok | § 143a | [NSS-SR-7Ssk-80-2025.md](NSS-SR-7Ssk-80-2025.md) |
 | NSS SR | [7Ssk/89/2022](NSS-SR-7Ssk-89-2022.md) | 27. 6. 2023 | rozsudok | § 35 | [NSS-SR-7Ssk-89-2022.md](NSS-SR-7Ssk-89-2022.md) |
@@ -50,6 +51,6 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 43 rozhodnutí,
 | NSS SR | [9Sžsk/121/2020](NSS-SR-9Sžsk-121-2020.md) | 15. 12. 2021 | rozsudok | § 33 | [NSS-SR-9Sžsk-121-2020.md](NSS-SR-9Sžsk-121-2020.md) |
 | NSS SR | [9Sžsk/133/2020](NSS-SR-9Sžsk-133-2020.md) | 23. 2. 2022 | rozsudok | § 113; § 6 | [NSS-SR-9Sžsk-133-2020.md](NSS-SR-9Sžsk-133-2020.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (106):** § 1, § 2, § 3, § 4, § 5, § 9, § 9a, § 10, § 12, § 14, § 15, § 17, § 18, § 26, § 30, § 32, § 37a, § 43, § 44, § 45, § 53, § 55, § 56, § 60, § 64a, § 65a, § 66a, § 67, § 69, § 70, § 73, § 75, § 76, § 77, § 78, § 78a, § 78e, § 81, § 81a, § 86, § 86a, § 87, § 89, § 90, § 91, § 92, § 94, § 95, § 96, § 97, § 98, § 100, § 102, § 103a, § 104, § 105, § 106, § 107, § 108, § 110, § 112, § 116, § 117, § 118, § 119, § 122, § 131, § 132, § 133, § 134, § 135, § 138, § 139, § 140, § 141, § 142, § 143d, § 143e, § 143f, § 143g, § 143i, § 143j, § 143l, § 143m, § 143n, § 143o, § 143p, § 143r, § 143s, § 143u, § 143v, § 143w, § 143y, § 143ac, § 143ae, § 143af, § 143ai, § 143aj, § 143al, § 143am, § 143ao, § 143ap, § 143ar, § 143as, § 143at, § 143au
+**Ustanovenia bez judikatúry z miestnych zdrojov (117):** § 1, § 2, § 3, § 4, § 5, § 8, § 9, § 9a, § 10, § 12, § 14, § 15, § 17, § 18, § 19, § 26, § 30, § 31, § 32, § 37, § 37a, § 43, § 44, § 45, § 50, § 53, § 55, § 56, § 60, § 64a, § 65, § 65a, § 66a, § 69, § 70, § 73, § 75, § 76, § 77, § 78, § 78a, § 78e, § 79, § 80, § 81, § 81a, § 86, § 86a, § 87, § 89, § 90, § 91, § 92, § 94, § 95, § 96, § 97, § 98, § 99, § 100, § 102, § 103a, § 104, § 105, § 106, § 107, § 108, § 110, § 112, § 114, § 116, § 117, § 118, § 119, § 122, § 131, § 132, § 133, § 134, § 135, § 138, § 139, § 140, § 141, § 142, § 143d, § 143e, § 143f, § 143g, § 143i, § 143j, § 143k, § 143l, § 143m, § 143n, § 143o, § 143p, § 143r, § 143s, § 143u, § 143v, § 143w, § 143y, § 143ac, § 143ae, § 143af, § 143ah, § 143ai, § 143aj, § 143al, § 143am, § 143ao, § 143ap, § 143ar, § 143as, § 143at, § 143au
 
-Ďalších 46 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+Ďalších 31 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.

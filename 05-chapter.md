@@ -154,6 +154,11 @@ Ustanovenie definuje okruh osôb, ktorým môže byť dávka fakticky vyplácan�
 
 Ustanovenie upravuje osobitný, od všeobecného dedičského práva oddelený spôsob prechodu nárokov na už splatné, ale nevyplatené sumy dávok po smrti oprávnenej osoby. Zákon rozlišuje dve situácie: nárok už uplatnený pred smrťou (odsek 1, pre všetky dávky sociálneho zabezpečenia) a nárok na úrazové a nemocenské zabezpečenie, ktorý oprávnený nestihol uplatniť pred smrťou, hoci podmienky naň splnil (odsek 2). V oboch prípadoch prechádzajú sumy splatné ku dňu úmrtia v pevne stanovenom poradí — najprv na manžela (manželku), potom na deti a napokon na rodičov —, pričom ide o poradie postupné, nie súbežné delenie medzi všetky tri skupiny naraz. Kľúčové je pravidlo odseku 3: tieto nároky nie sú súčasťou dedičstva, a teda sa na ne nevzťahujú všeobecné pravidlá dedičského konania (netreba čakať na jeho skončenie, neprihliada sa na závet); predmetom dedičstva sa stávajú až subsidiárne, ak niet žiadnej z uvedených osôb. Ak neexistujú ani také osoby, sumy pripadajú v prospech osobitného účtu (odsek 4), teda toho istého fondu, z ktorého sa financuje výsluhové zabezpečenie a s ktorým pracujú aj § 114 ods. 5 a 6 a prechodné ustanovenia § 123 a § 124.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/101/2025](https://obcan.justice.sk/content/public/item/8e7715fc-3753-488e-aee7-d37748aa270c) — 27. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-101-2025.md)
+  > „Otázku prechodu nárokov (vojaka) na dávku sociálneho zabezpečenia v rámcovej rovine upravuje ustanovenie § 111 citovaného zákona. Ustanovenie § 111 ods. 2 zákona č. 328/2002 Z. z. síce rieši otázku prechodu nároku na dávku úrazového zabezpečenia a nemocenského zabezpečenia, avšak pre prípad úmrtia vojaka pred uplatnením nároku na tieto dávky. V prejednávanej veci však došlo k úmrtiu pozostalého rodiča pred uplatnením jeho nároku na dávku jednorazového odškodnenia pozostalých.“
+
 ### § 112
 
 **Doslovné znenie:**
@@ -418,6 +423,11 @@ Ustanovenie definuje pojem nezaopatreného dieťaťa, ktorý je nevyhnutným kva
 > (5) O pozbavení a o obmedzení spôsobilosti na právne úkony, o zákonnom zástupcovi policajta alebo profesionálneho vojaka, alebo iného poberateľa dávky sociálneho zabezpečenia, ktorý bol tejto spôsobilosti pozbavený alebo ktorého spôsobilosť na právne úkony bola obmedzená, a o vyhlásení osoby za mŕtvu platia rovnako ustanovenia osobitného predpisu.60)
 
 Paragraf preberá civilnoprávnu konštrukciu právnej subjektivity a spôsobilosti na právne úkony a prispôsobuje ju osobitostiam sociálneho zabezpečenia ozbrojených zložiek. Spôsobilosť mať práva a povinnosti (spôsobilosť na práva) vzniká policajtovi a profesionálnemu vojakovi až dňom prijatia do služobného pomeru — teda neskôr než narodením, na rozdiel od iného poberateľa dávky (napríklad pozostalého dieťaťa), ktorému táto spôsobilosť vzniká narodením ako podľa všeobecného občianskeho práva (odseky 1 a 2); obom kategóriám zaniká smrťou alebo vyhlásením za mŕtveho, čo sa premieta do zániku nároku podľa § 106 ods. 3 a 4. Spôsobilosť samostatne konať (spôsobilosť na právne úkony) vzniká iným poberateľom dávky dovŕšením 18 rokov veku (odsek 3) — práve tento moment je rozhodujúcim medzníkom aj pre zánik postavenia osobitného príjemcu podľa § 110 ods. 2 písm. b) a pre právo požiadať o priamu výplatu podľa § 110 ods. 3. Do dovŕšenia plnoletosti musí byť dieťa v právnych vzťahoch sociálneho zabezpečenia zastúpené zákonným zástupcom, ktorého okruh určuje osobitný predpis (odsek 4). Odsek 5 napokon pre otázky pozbavenia či obmedzenia spôsobilosti na právne úkony, pre určenie zákonného zástupcu takto obmedzenej osoby a pre vyhlásenie osoby za mŕtvu odkazuje na všeobecnú civilnoprávnu úpravu, čím sa vyhýba duplicitnej osobitnej úprave týchto inštitútov v tomto zákone.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/4/2023](https://obcan.justice.sk/content/public/item/b247f653-8500-4508-8efa-4e163fd23310) — 28. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-4-2023.md)
+  > „Dané ustanovenie zakotvuje spôsobilosť mať procesné práva a povinnosti, ktoré cit. zákon priznáva policajtom, teda tie práva a povinnosti, ktoré policajtom z aktuálne účinného zákona prináležia. Uvedený zákon totiž môže byť v rámci zákonodarného procesu menený a preto je potrebné pri priznávaní konkrétnych práv alebo povinností policajtom aplikovať vždy účinné znenie zákona (porov. rozsudok tunajšieho súdu sp. zn. 7 Sžsk 36/2021).“
 
 #### DRUHÁ HLAVA — PRECHODNÉ USTANOVENIA
 

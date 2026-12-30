@@ -22,6 +22,13 @@
 
 *Poznámka:* Pasáž sa týka pojmu výsadkový výcvik podľa § 24 ods. 3 písm. i).
 
+**K § 27:**
+
+> „Záver o príslušnosti či právomoci iného orgánu nevyplýva ani zo smernice č. 21/2024, takže možno ponechať bez hlbšieho rozboru otázku, či by vôbec táto smernica (ako“
+>
+> „podzákonný právny akt, vydaný podľa § 27 zákona č. 328/2002 Z. z.) mohla modifikovať ustanovenia o príslušnosti (právomoci) upravené v zákone.“
+
 ## Citované v komentári
 
 - § 24 — [02-chapter.md](../02-chapter.md)
+- § 27 — [02-chapter.md](../02-chapter.md)
