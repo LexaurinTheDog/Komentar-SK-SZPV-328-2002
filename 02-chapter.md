@@ -58,6 +58,17 @@ Ustanovenie zavádza jednorazové mimoriadne odškodnenie ako osobitnú dávku �
 
 Zodpovednosť pri úmrtí policajta alebo profesionálneho vojaka následkom služobného úrazu alebo choroby z povolania
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/41/2023](https://obcan.justice.sk/content/public/item/aad190e2-00e3-4f70-8643-9192737cdd8d) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-41-2023.md)
+  > „Môže ísť najmä o činnosti pri nácviku prvkov zoskoku na zariadeniach určených na precvičovanie jednotlivých prvkov zoskokov padákom, pri ktorých hrozí obdobné riziko ako pri zoskoku (napr. následky nesprávneho dopadu, trhnutie pri otvorení padáka, zamotanie sa do padáka, vlečenie padákom). Takýto výklad podľa kasačného súdu nielen rešpektuje systematické súvislosti jednotlivých písmen v § 24 ods. 3 zákona č. 328/2002 Z. z., ale zodpovedá tiež účelu tejto úrazovej dávky: už z pojmu jednorazové mimoriadne odškodnenie je zrejmé, že má byť spojené s určitými mimoriadnymi okolnosťami, ktoré sú vyjadrené tým, že služobný úraz vznikol za situácie, ktorá je typicky spojená s vyšším rizikom.“
+  *Poznámka:* Pasáž sa týka pojmu výsadkový výcvik podľa § 24 ods. 3 písm. i).
+- *NSS SR* [7Ssk/194/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-194-2022.md)
+  > „Všetky odkazy na jednotlivé články smernice, ktoré žalobca v kasačnej sťažnosti v tejto súvislosti uviedol, vedú k jednoznačnému záveru, že veliteľ má právomoc zabezpečiť vyšetrenie služobného úrazu, vrátane rozhodnutia, či úrazový dej je alebo nie je služobným úrazom, avšak v rámci tejto kompetencie nerozhoduje o tom, či bol služobný úraz spôsobený za nebezpečných podmienok.“
+  >
+  > „Legálna definícia pojmu „výcvik v poľných podmienkach“ nie je uvedená ani v zákone č. 328/2002 Z.z. ani v zákone č. 281/2015 Z.z. o štátnej službe profesionálnych vojakov. … Keďže v čase začiatku účinnosti zákona č. 328/2002 Z.z. už existovala definícia pojmu „výcvik v poľných podmienkach“ v inom zákone, je logické, že zákonodarca rovnakému pojmu použitému v novom zákone mal úmysel dať rovnaký obsah, aký formuloval v už účinnom právnom predpise.“
+  *Poznámka:* Inou definíciou je § 16 ods. 1 zákona č. 380/1997 Z. z. o peňažných náležitostiach vojakov.
+
 ### § 25
 
 **Doslovné znenie:**
@@ -202,6 +213,14 @@ Toto ustanovenie rieši dynamiku nárokov na náhradu škody z úrazového zabez
 > **(5)** Za chorobu z povolania sa považuje aj choroba vzniknutá pred jej zaradením do zoznamu chorôb z povolania, a to od jej zaradenia do zoznamu, ale iba za dobu najviac troch rokov pred jej zaradením do zoznamu.
 
 Ustanovenie prináša legálnu definíciu služobného úrazu a choroby z povolania, ktorá je kľúčová pre uplatnenie všetkých dávok úrazového zabezpečenia podľa § 24 a nasl. Definičnými znakmi služobného úrazu sú poškodenie zdravia alebo smrť spôsobené nezávisle od vôle postihnutého, krátkodobým, náhlym a násilným pôsobením vonkajších vplyvov, pričom odsek 1 vymedzuje päť okruhov súvislosti so službou — výkon služobných činností a príkazov nadriadeného vrátane bežných prestávok, konanie v záujme služby, konanie inej osoby motivované príslušnosťou k ozbrojenému zboru alebo silám, cestu na mimoriadne povolanie do služby a činnosť vo verejnom záujme alebo pri ochrane života, zdravia či majetku. Odsek 2 rozširuje pojem služobného úrazu aj na úraz vyvolaný samotným výkonom služby. Odsek 3 naopak vylučuje z pojmu služobného úrazu prípady uvedené v § 6 ods. 7, a to aj keby inak boli formálne splnené podmienky odseku 1. Odseky 4 a 5 definujú chorobu z povolania odkazom na zoznam chorôb z povolania vedený podľa všeobecného predpisu o sociálnom poistení, pričom pripúšťajú aj spätné uznanie choroby, ktorá vznikla už pred jej zaradením do zoznamu, najviac však za obdobie troch rokov pred týmto zaradením.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžso/18/2016](https://obcan.justice.sk/content/public/item/d2e18288-6116-4821-b1d3-191a0c82c415) — 20. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžso-18-2016.md)
+  > „Pri skúmaní, či úraz, ktorý utrpel vojak v priebehu trvania jeho vyslania do vojenskej misie, je služobným úrazom, treba tiež skúmať, či k nemu nedošlo počas prestávok v službe a posudzovať, či vzhľadom na podmienky výkonu služby k úrazu nedošlo pri vykonávaní činností, obvyklých v čase takýchto prestávok.“
+- *NS SR* [1Sžso/58/2013](https://obcan.justice.sk/content/public/item/1d297d42-bb55-4746-ab8f-5b9a4d3a6091) — 18. 11. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-58-2013.md)
+  > „Z neho nepochybne vyplýva, že zákonodarca neviaže pojem služobného úrazu striktne iba na okamžité pôsobenie vonkajších vplyvov počas určitého výkonu služby, ale tento pojem viaže alternatívne aj na takú zmenu v zdravotnom stave (legislatívne vyjadrené ako „úraz“), ktorý mal uvedený jednotlivec utrpieť v príčinnej súvislosti s výkonom svojej služby.“
+  *Poznámka:* Pasáž sa vzťahuje na § 29 ods. 2 (úraz utrpený pre výkon služby), ktorý podľa súdu modifikuje definíciu služobného úrazu v odseku 1.
 
 #### ŠTVRTÁ ČASŤ – VÝSLUHOVÉ ZABEZPEČENIE
 
@@ -424,6 +443,11 @@ Ustanovenie upravuje sankčné zníženie odchodného o jednu tretinu v prípado
 > 2. na neho podaná obžaloba.31ea)
 
 Ustanovenie taxatívne vymedzuje najzávažnejšie dôvody skončenia služobného pomeru, pri ktorých odchodné podľa § 33 nepatrí vôbec — pri policajtoch ide o hrubé porušenie služobnej prísahy alebo služobnej povinnosti odôvodňujúce záver, že ponechanie v služobnom pomere by bolo na ujmu dôležitých záujmov štátnej služby, alebo o právoplatné odsúdenie za úmyselný trestný čin, resp. za trestný čin s nepodmienečným trestom (odsek 1). Pri profesionálnych vojakoch odsek 2 obdobne viaže vylúčenie nároku na porušenie základných povinností a na odsúdenie za vymedzené trestné činy, pričom — rovnako ako pri § 31 ods. 7 — postihuje aj samotné podanie obžaloby, nielen právoplatné odsúdenie. Tieto ustanovenia tak plnia sankčnú a preventívnu funkciu, keď vylučujú z nároku na odchodné osoby, ktorých služobný pomer skončil z dôvodov najzávažnejšieho porušenia disciplíny alebo trestnej zodpovednosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/89/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-89-2022.md)
+  > „Personálny rozkaz č. 32, hoci bol riadne vydaný a nadobudol aj právoplatnosť, nestihol nadobudnúť účinky skončenia služobného pomeru žalobcu skôr, než sa tento pomer skončil inak. Ak sa teda služobný pomer skončil uvoľnením k 31. júlu 2019, nemohol sa ešte raz skončiť 1. augusta 2019 prepustením z dôvodu v zmysle § 192 ods. 1 písm. e) zákona č. 73/1998 Z. z. Pokiaľ teda žalovaný a jeho odbor sociálneho zabezpečenia vychádzali z toho, že priznaniu odchodného podľa § 35 ods. 1 písm. a) zákona č. 328/2002 Z. z. bráni okolnosť, že služobný pomer žalobcu sa skončil prepustením z tohto dôvodu, vec nesprávne právne posúdili.“
 
 ### § 37
 

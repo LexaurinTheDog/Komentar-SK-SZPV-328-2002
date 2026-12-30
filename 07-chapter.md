@@ -232,6 +232,12 @@ Ustanovenie zabezpečuje, aby sa vdovský výsluhový dôchodok, odvodený od v�
 
 Ustanovenie novelizuje a spresňuje mechanizmus žiadosti hasiča o starobný, resp. predčasný starobný dôchodok podľa všeobecných predpisov o sociálnom poistení, ktorý bol pôvodne upravený v § 143k ods. 9 a 10. Kým pôvodná úprava viazala žiadosť na prísnu 15-dňovú lehotu od skončenia služobného pomeru a týkala sa len obdobia rokov 2008 až 2010, § 143t odsekmi 1 a 2 toto obmedzenie odstraňuje — hasič, ktorému služobný pomer skončil v rokoch 2008 (odsek 1) alebo v období 2009 až 2010 (odsek 2), môže požiadať Sociálnu poisťovňu o priznanie dôchodku bez viazanosti na krátku lehotu. Odsek 3 zachováva pôvodný princíp, že podaním žiadosti zaniká hasičovi nárok na výsluhové zabezpečenie podľa tohto zákona. Odsek 4 explicitne vylučuje súbežné použitie pôvodnej (prísnejšej) úpravy podľa § 143k ods. 9 a 10 od 1. januára 2009, čím sa jednoznačne určuje, že od tohto dátumu sa uplatňuje výlučne nová, miernejšia úprava podľa tohto ustanovenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9So/33/2016](https://www.nsud.sk/data/att/3c6/645217.0e9f27.pdf) — 25. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9So-33-2016.md)
+  > „Príslušníkovi Hasičského a záchranárskeho zboru, ktorý ukončil služobný pomer v dobe od 01.01.2008 do 31.12.2010 a v tejto dobe mu bol priznaný výsluhový dôchodok podľa zákona č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov v znení neskorších predpisov … dňom podania žiadosti na Sociálnu poisťovňu o starobný dôchodok zaniká podľa § 143t ods. 3 zákona č. 328/2002 Z. z. a § 293be zákona č. 461/2003 Z. z. nárok na výsluhový dôchodok ako dávku výsluhového zabezpečenia. Výkon služby od tohto dňa už nárok na výsluhový dôchodok nezakladá, preto od tohto dňa nie je dôvod na vylúčenie obdobia trvania služby príslušníka Hasičského a záchranárskeho zboru z obdobia dôchodkového poistenia postupom podľa § 60 ods. 2 a § 255 ods. 5 zákona č. 461/2003 Z. z.“
+  *Poznámka:* Súd tu preberá záver svojho skoršieho rozsudku sp. zn. 9So/107/2015 z 29. 3. 2017.
+
 ### § 143u
 
 **Doslovné znenie:**
@@ -383,6 +389,13 @@ Ustanovenie nadväzuje na § 143x a upravuje dobu poskytovania a výšku výsluh
 > **(2)** Policajtovi alebo profesionálnemu vojakovi, ktorého služobný pomer vznikol pred 1. májom 2013 a ktorý je po predchádzajúcom skončení služobného pomeru po 30. apríli 2013 bezprostredne nasledujúcim dňom opätovne prijatý do služobného pomeru, patrí odchodné podľa odseku 1.
 
 Ustanovenie sa týka odchodného, teda jednorazovej dávky vyplácanej pri skončení služobného pomeru. Pre policajtov a profesionálnych vojakov, ktorých služobný pomer vznikol pred 1. májom 2013 a trvá aj po tomto dátume, zákon zachováva nárok na odchodné a spôsob jeho posudzovania podľa predpisov účinných do 30. apríla 2013 (teda podľa pôvodnej, priaznivejšej úpravy), s jedinou výnimkou — samotný základ na výpočet odchodného sa už určuje podľa novej metodiky uvedenej v § 143ac ods. 1 (mimo tejto kapitoly). Ide teda o čiastočnú kontinuitu: zachovaný je nárok a spôsob posudzovania podmienok, zmenený je len technický spôsob zistenia peňažného základu. Odsek 2 rozširuje tento režim aj na prípad bezprostredného opätovného prijatia do služobného pomeru po jeho skončení po 30. apríli 2013, aby nedochádzalo k neodôvodnenému znevýhodneniu príslušníkov, ktorí v službe pokračovali bez prerušenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/4/2023](https://obcan.justice.sk/content/public/item/b247f653-8500-4508-8efa-4e163fd23310) — 28. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-4-2023.md)
+  > „Zákon č. 80/2013 Z. z., ktorý novelizoval zákon č. 328/2002 Z. z. a nadobudol účinnosť dňom 1. mája 2013, priniesol zmeny týkajúce sa o. i. aj odchodného v podobe predĺženia doby trvania služobného pomeru potrebnej pre vznik nároku na odchodné a zníženia maximálnej výmery odchodného u policajtov, ktorí budú (opätovne) prijatí do služobného pomeru odo dňa účinnosti tejto novely zákona.“
+  >
+  > „Vzhľadom na to, že žalobkyňa pred 1. májom 2013 nesplnila zákonom stanovené podmienky na priznanie odchodného, nevznikol jej naň ani nárok. V dôsledku toho žalobkyňa nemala právo a legitímne očakávania, do ktorých by jej zmena právnej úpravy mohla zasiahnuť. Žalobkyňa sa tak bez ďalšieho nemohla pri vzniku jej pomeru spoliehať na to, že právna úprava odchodného ostane po celú dobu trvania jej služobného pomeru nezmenená“
 
 ### § 143aa
 

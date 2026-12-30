@@ -152,6 +152,11 @@ Obdobný princíp ako v predchádzajúcich dvoch paragrafoch sa uplatňuje aj pr
 
 Paragraf 66 vymedzuje dve odlišné situácie súbehu, v ktorých sa — na rozdiel od súbehu dvoch dávok toho istého druhu podľa § 65 a § 65a — nárok nekráti. Odsek 1 rieši súbeh výsluhových dávok s dôchodkom priznaným podľa všeobecných predpisov o sociálnom poistení (teda „civilným" starobným, invalidným či pozostalostným dôchodkom zo Sociálnej poisťovne) — keďže ide o dávky z odlišných, samostatne financovaných systémov, obe sa vyplácajú súbežne v plnej výške bez akéhokoľvek krátenia. Ide o typickú situáciu bývalého príslušníka, ktorý si po skončení služby popri výsluhovom dôchodku odpracoval aj obdobie zakladajúce nárok na civilný dôchodok. Odsek 2 potom rieši súbeh medzi rôznymi druhmi výsluhových dávok navzájom, ktoré ale nie sú toho istého druhu (na rozdiel od § 65) — konkrétne súbeh pozostalostných dávok (vdovský, vdovecký výsluhový dôchodok) s vlastnými dávkami toho istého poberateľa (výsluhový dôchodok, invalidný výsluhový dôchodok, výsluhový príspevok) a obdobne súbeh sirotského výsluhového dôchodku s invalidným výsluhovým dôchodkom alebo výsluhovým príspevkom. Tu zákon výslovne stanovuje, že výplata sa neobmedzuje — pozostalostné dávky teda dopĺňajú vlastný nárok poberateľa, pretože reflektujú odlišnú sociálnu udalosť (úmrtie živiteľa) než vlastný dôchodok alebo príspevok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/158/2023](https://obcan.justice.sk/content/public/item/df359562-67a5-4f1d-89d4-6e5210ffff0c) — 29. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-158-2023.md)
+  > „Najvyšší správny súd konštatuje, že § 66 zákona č. 328/2002 Z. z. nevylučuje súbežný nárok na výplatu výsluhového dôchodku s nárokom na dôchodok podľa všeobecných predpisov (t. j. zákon č. 100/1988 Zb., resp. zákona č. 461/2003 Z. z.), avšak tento nárok by musel vzniknúť nezávisle od seba, t. j. bez duplicitného započítania rovnakých dôb zamestnania/služby pre jednotlivé druhy dávok (dôchodkov), tak ako to bolo aj v prípade žalobcu.“
+
 ### § 66a
 
 **Doslovné znenie:**

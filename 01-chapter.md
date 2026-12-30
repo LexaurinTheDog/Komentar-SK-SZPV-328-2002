@@ -148,6 +148,12 @@ Odseky 5 a 6 riešia postavenie osôb dočasne mimo výkonu služby — zaraden�
 
 Odseky 7 až 9 obsahujú sankčné ustanovenia znižujúce nemocenské v prípadoch, keď si policajt alebo profesionálny vojak spôsobí neschopnosť sám zavineným konaním (požitím alkoholu či návykových látok, úmyselným trestným činom, sebapoškodením) alebo poruší liečebný režim — nemocenské sa v takom prípade kráti na polovicu, prípadne pri súbehu oboch dôvodov až na štvrtinu, a pri opakovanom porušení liečebného režimu klesá na 10 % čistého denného služobného platu. Tieto ustanovenia plnia preventívnu a sankčnú funkciu a majú motivovať príslušníkov k zodpovednému správaniu počas dočasnej neschopnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/133/2020](https://obcan.justice.sk/content/public/item/42a3ed4f-e81b-43c0-99c7-438845748eeb) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-133-2020.md)
+  > „Disciplinárne potrestanie podľa zákona č. 73/1998 Z. z., ani zníženie nemocenského podľa § 6 ods. 8 zákona č. 328/2002 Z. z. nie sú odsúdeniami za trestný čin ani oslobodeniami spod obžaloby, preto ich súbeh citované ustanovenie nevylučuje.“
+  *Poznámka:* Citovaným ustanovením je čl. 50 ods. 7 Ústavy SR (zákaz opätovného trestného stíhania).
+
 ### § 7
 
 **Doslovné znenie:**
