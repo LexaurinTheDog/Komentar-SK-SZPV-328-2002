@@ -20,6 +20,8 @@
 
 > „Náhrada za sťaženie spoločenského uplatnenia je jednorazová peňažná dávka a v danom prípade poskytovaná z osobitného systému úrazového zabezpečenia a vyplácaná príslušným útvarom sociálneho zabezpečenia Ministerstva vnútra Slovenskej republiky (§ 81 ods. 2 písm. a/ v spojení s § 93 a nasl. zákona č. 328/2002 Z.z.). Nakoľko však zákon č. 328/2002 Z.z. bližšie neupravuje otázky týkajúce sa policajtom uplatneného nároku o dávku úrazového zabezpečenia za služobný úraz, tu konkrétne náhradu za sťaženie spoločenského uplatnenia, je nevyhnutné v súlade s § 22 zákona č. 328/2002 Z.z. aplikovať relevantné ustanovenia (všeobecného) zákona č. 437/2004 Z.z. upravujúceho podmienky priznania a poskytovania náhrady za bolesť a náhrady za sťaženie spoločenského uplatnenia, vydávanie lekárskeho posudku o bolestnom a sťažení spoločenského uplatnenia a jeho náležitosti, zásady na hodnotenie bolesti a zásady na hodnotenie sťaženia spoločenského uplatnenia.“
 
+**Preukázanie služobného úrazu.** Kasačný súd skúmal, či sa poškodenie zdravia dalo spoľahlivo spojiť s výkonom služby. Medzi udalosťou a preukázaným oznámením uplynulo niekoľko dní. Podľa súdu sa už nedalo spoľahlivo vylúčiť, že poškodenie vzniklo až v tomto intervale. Rozsudok krajského súdu zrušil a vec mu vrátil na nové posúdenie (body 35 až 39).
+
 ## Citované v komentári
 
 - § 20 — [01-chapter.md](../01-chapter.md)

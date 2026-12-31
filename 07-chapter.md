@@ -432,6 +432,8 @@ Ustanovenie je vstupnou normou k prechodnému režimu nároku na výsluhový dô
 - *NSS SR* [6Ssk/7/2023](https://obcan.justice.sk/content/public/item/d2b2116a-b263-43c1-8c2e-49ca595f9c06) — 30. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-7-2023.md)
   > „Posudzovanie tohto konfliktu intertemporality by sa malo riadiť hľadiskom proporcionality a malo by viesť k záveru o takom spôsobe legislatívneho riešenia časového stretu právnych úprav, ktoré by nenarušilo princíp právnej istoty, ako ani princíp rovnosti, ale ich primeraným spôsobom vyvažovalo (pozri napríklad nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 25/05). V individuálnej rovine, teda v kontexte na tu prejednávaný prípad vo vzťahu k žalobkyni prechodné ustanovenia § 143aa, § 143ab a § 143ac sú odrazom primeraného a postupného realizovania zmien zavedených zákonom č. 80/2013 Z. z.“
 
+  **Výber prechodnej úpravy a následná ústavná kontrola.** K 30. aprílu 2013 mala žalobkyňa za sebou 13 rokov a 246 dní služby. Podľa § 143aa písm. c) sa na ňu vzťahovala hranica 17 rokov. Na výpočet dávky sa jej napokon zhodnotilo 20 skončených rokov, ktorým zodpovedalo 40 % základu (bod 38). Súd námietke pravej retroaktivity nevyhovel a kasačnú sťažnosť zamietol (body 39 a 45). Ústavný súd v uznesení III. ÚS 93/2024-14 zo dňa 20. februára 2024 poukázal na vysvetlenie časových účinkov zmeny a sťažnosť pri predbežnom prerokovaní odmietol ako zjavne neopodstatnenú (body 15 a 19).
+
 ### § 143ab
 
 

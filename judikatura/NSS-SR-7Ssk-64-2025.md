@@ -14,7 +14,9 @@
 
 **K § 68:**
 
-> „K sťažnostnej námietke, že správny súd zvolil formalistický jazykový výklad tohto ustanovenia, poukazujúc na slovo „percento“ v jednotnom čísle, kasačný súd poukazuje na vysvetlenie uvedené vyššie, že ustanovenie § 68 ods. 16 zákona č. 328/2002 Z. z. od 1. januára 2018 používa formuláciu „percento zvýšenia dôchodkových dávok ustanoveného na kalendárny rok“, čím sa rozumie presne to percento zvýšenia, ktoré bolo od 1. januára 2018 ustanovené v § 82 ods. 1 zákona č. 461/2003 Z. z. … Slovo „percento“ v spojení „percento zvýšenia“ sa v citovaných právnych predpisoch používa ako synonymum výrazu „percentuálna sadzba“, resp. „percentuálna miera“. Pokiaľ teda tieto ustanovenia hovoria o „percente“ zvýšenia, označujú týmto jednotným číslom (jednu) percentuálnu sadzbu, ale nie jeden percentuálny bod (v zmysle 1 %).“
+> „Slovo „percento“ v spojení „percento zvýšenia“ sa v citovaných právnych predpisoch používa ako synonymum výrazu „percentuálna sadzba“, resp. „percentuálna miera“. Pokiaľ teda tieto ustanovenia hovoria o „percente“ zvýšenia, označujú týmto jednotným číslom (jednu) percentuálnu sadzbu, ale nie jeden percentuálny bod (v zmysle 1 %).“
+
+**Riadna a mimoriadna valorizácia v roku 2023.** Pri zvýšení výsluhového dôchodku od 1. júla 2023 o 11,80 % súd riešil, či sa pridá aj mimoriadna valorizácia podľa § 293fzc zákona č. 461/2003 Z. z. V bodoch 9 a 10 prevzal závery rozsudku 7Ssk/27/2025 (najmä body 18 a 19). Odkaz na ročnú sadzbu spájal s medziročným rastom cien pre domácnosti dôchodcov. Pri mimoriadnej valorizácii poukázal na pevný júlový termín aj riziko dvojitého zohľadnenia tej istej inflácie. Nezahrnutie mimoriadnej valorizácie nepovažoval za medzeru, ktorú by mohol vyplniť analógiou. Kasačnú sťažnosť zamietol (body 13 až 15).
 
 ## Citované v komentári
 

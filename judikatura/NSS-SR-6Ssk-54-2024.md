@@ -18,7 +18,9 @@
 >
 > „Zákonodarca môže pri posudzovaní nákladov na valorizáciu výsluhových dôchodkov posudzovať ekonomickú únosnosť takého opatrenia vzhľadom na možnosti štátu, môže prihliadnuť aj na celkovú úroveň (výšku) zabezpečenia výsluhovou dávkou a nemusí upraviť valorizáciu výsluhových dávok spôsobom obdobným valorizácii starobných dôchodkov.“
 
-*Poznámka:* Rozhodnutie odkazuje na prvú vetu § 68 ods. 3 v staršom znení; v aktuálnom znení je nezapočítanie doby zhodnotenej zvýhodneným započítaním upravené v tretej vete § 68 ods. 3.
+**Zvýšenie od 1. júla 2015.** Súd odlíšil pôvodnú výšku dávky od výpočtu jej každoročného zvýšenia. Zvýhodnený zápočet 28 rokov zostal zachovaný pre pôvodný nárok a jeho výšku. Pri určení pevnej sumy zvýšenia podľa vtedy posudzovaného § 68 ods. 3 vychádzal súd z 23 rokov skutočnej služby. Zmenu pravidiel budúceho zvyšovania posúdil ako prípustnú nepravú retroaktivitu a kasačnú sťažnosť zamietol (body 52 až 57).
+
+*Poznámka k zneniu predpisu.* Bod 54 rozsudku uvádza pri nezapočítaní zvýhodnenej doby prvú vetu § 68 ods. 3. V znení účinnom 1. júla 2015 je pravidlo o nezapočítaní už v tretej vete. Prvá veta upravuje výpočet pevnej sumy zvýšenia. Rovnaké poradie viet má aj znenie účinné od 1. júla 2026.
 
 ## Citované v komentári
 

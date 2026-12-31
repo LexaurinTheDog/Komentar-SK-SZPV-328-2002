@@ -117,6 +117,10 @@ Zodpovednosť pri úmrtí policajta alebo profesionálneho vojaka následkom slu
 
 Ustanovenie upravuje dávky, ktoré patria pozostalým, ak policajt alebo profesionálny vojak zomrel v dôsledku služobného úrazu alebo choroby z povolania. Príslušný útvar sociálneho zabezpečenia ministerstva, resp. Vojenský úrad sociálneho zabezpečenia, poskytuje náhradu len v rozsahu, v akom za škodu zodpovedá služobný úrad alebo služobný orgán, teda ide o zodpovednostný, nie automatický nárok. Zákon vymedzuje päť okruhov nárokov: náhradu liečebných nákladov, náhradu primeraných nákladov na pohreb (bližšie konkretizovanú v odseku 3, vrátane limitu na pomník alebo náhrobnú tabuľu vo výške desaťnásobku životného minima a limitu na smútočné ošatenie a posedenie vo výške tretiny skutočných nákladov, najviac 331,93 eura), náhradu nákladov na výživu pozostalých (viazanú na súdom určenú vyživovaciu povinnosť zomretého a obmedzenú výškou dôchodku, na ktorý by mal zomretý nárok), jednorazové odškodnenie pozostalých a zvýšené jednorazové odškodnenie pozostalých. Kým "obyčajné" jednorazové odškodnenie podľa odsekov 7 a 8 patrí manželovi a deťom s nárokom na sirotský výsluhový dôchodok bez väzby na osobitné rizikové okolnosti úrazu, zvýšené jednorazové odškodnenie podľa odsekov 9 a 10 sa viaže výslovne na úmrtie za podmienok podľa § 24 (nebezpečné alebo obzvlášť nebezpečné podmienky), a preto je citeľne vyššie — až do šesťdesiatnásobku základu. Ak niet manžela ani detí, prechádza nárok na rodičov zomretého, pri zvýšenom odškodnení však v zníženej sadzbe dvadsaťpäťnásobku základu.
 
+**Náhrada primeraných nákladov spojených s úmrtím vojaka.** Pri posudzovaní žiadosti pozostalého bolo treba objasniť, či smrť súvisela so služobným úrazom. Orgán sa nezaoberal osobitným vymedzením úrazu v § 29 ods. 2 a neodstránil rozpory medzi svedeckými poznatkami a odbornými závermi. NS správne rozhodnutie zrušil a vec vrátil na doplnenie dokazovania. O priznaní náhrady sám nerozhodol.
+
+*NS SR, rozsudok zo dňa 18. 11. 2014, [1Sžso/58/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=167147), ECLI:SK:NSSR:2014:1012201290.1.*
+
 ### § 26
 
 **Doslovné znenie:**
@@ -534,8 +538,14 @@ Ustanovenie zakladá základný nárok na výsluhový dôchodok — hlavnú dáv
 
 - *NSS SR* [6Ssk/66/2025](https://obcan.justice.sk/content/public/item/424ff427-38e4-477b-945a-5def6ad43145) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-66-2025.md)
   > „Na zdôraznenie správnosti týchto záverov je potrebné zdôrazniť, že nie nástup do štátnej služby príslušníka, ale až splnenie podmienok podľa § 38 ods. 1 zákona č. 328/2002 Z.z. boli predpokladom na priznanie výsluhového dôchodku. Zhodne a v podstate rovnako tomu bolo aj u poistencov vo všeobecnom systéme sociálneho poistenia po nadobudnutí účinnosti zákona č. 461/2003 Z.z. o sociálnom poistení, podľa ktorého s účinnosťou od 01. januára 2004 sa zmenili podmienky vzniku nároku žiadateľov, napríklad aj na starobný dôchodok.“
+
+  **Rozhodný okamih a prechodné ustanovenia.** Súd rozlíšil nástup do služby a splnenie podmienok dôchodku. V posudzovanej veci bol po skončení služby priznaný trojročný výsluhový príspevok. Súd v nadväznosti na 6Ssk/13/2022 posúdil zmenu podmienok do budúcnosti ako prípustnú nepravú retroaktivitu a kasačnú sťažnosť zamietol (body 34 až 37 a 40). Pri hodnotení postupného predlžovania služby porov. aj uznesenie III. ÚS 645/2023, bod 13.
+
+  **Poznámka k citácii v bode 39.** Rozsudok uvádza III. ÚS 93/2014-14. Uznesenie z 20. februára 2024 o sťažnosti proti rozsudku [6Ssk/7/2023](judikatura/NSS-SR-6Ssk-7-2023.md) má podľa záhlavia a označenia napadnutého rozsudku číslo III. ÚS 93/2024-14.
 - *NSS SR* [7Ssk/33/2023](https://obcan.justice.sk/content/public/item/d4323f78-9a94-4718-b748-99dd5306c153) — 28. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-33-2023.md)
   > „Ustanovenie § 38 zákona č. 328/2002 Z. z. však ani do 30. apríla 2013, ani od 1. mája 2013 neviaže nárok na výsluhový dôchodok na dosiahnutie určitého (dôchodkového) veku, ale výlučne na určité trvanie služobného pomeru. Pri zohľadnení predpokladov pre vstup do tohto pomeru mohol policajt podľa predpisov účinných do 30. apríla 2013 získať 15 rokov služobného pomeru približne vo veku 35 až 36 rokov, teda v zásade ani nie v polovici obvyklého profesijného života a spravidla na úplnom vrchole jeho telesných a duševných síl. Nemožno teda povedať, že by predĺženie tejto doby znemožňovalo alebo ohrozovalo možnosť získať aj potrebnú novú dobu služby.“
+
+  **Dĺžka služby a legitímne očakávanie.** Žalobca do účinnosti novely nedosiahol pôvodne vyžadovaných 15 rokov služby. Súd prihliadol na to, že ďalšou službou mohol splniť prechodnú požiadavku 20 rokov. Predĺženie potrebnej služby preto v jeho prípade odlíšil od zvýšenia dôchodkového veku. Očakávanie nezmenenej úpravy nepovažoval za chránené a kasačnú sťažnosť zamietol (body 18, 20 a 21).
   *Poznámka:* Rozhodnutie sa týka prechodu z 15-ročnej na 25-ročnú dobu služby (novela č. 80/2013 Z. z.); súčasné znenie § 38 ods. 3 viaže pri niektorých dôvodoch skončenia služobného pomeru vznik nároku aj na dovŕšenie dôchodkového veku.
 
 ### § 39
@@ -552,6 +562,8 @@ Invalidný výsluhový dôchodok
 
 - *NS SR* [1So/5/2017](https://obcan.justice.sk/content/public/item/cccf769f-a892-4c68-8be1-917121ebb451) — 11. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1So-5-2017.md)
   > „Z ustanovení § 38, § 39 a § 128 ods. 1 zák. č. 328/2002 Z. z. vyplýva, že nemožno stotožňovať dobu pre vznik nároku na výsluhový dôchodok (trvanie služobného pomeru v rozsahu zakladajúcom nárok na výsluhový dôchodok) a spôsob určenia sumy výsluhového dôchodku.“
+
+  **Zvyšok služby pri výpočte starobného dôchodku.** V rozhodnom znení § 39 sa za službu nad 30 rokov výmera ďalej percentuálne nezvyšovala. Z tejto hranice súd nevyvodil, že každé obdobie nad 30 rokov treba zhodnotiť vo všeobecnom systéme. Osobitne posúdil zvyšných 182 dní, ktoré sa pri priznaní a výpočte výsluhového dôchodku nezohľadnili. Ich zohľadnenie vo všeobecnom systéme uznal a rozsudok krajského súdu potvrdil.
   *Poznámka:* Rozhodnutie vychádza zo znenia § 39 pred novelou č. 80/2013 Z. z. (iná výmera a iné maximum výsluhového dôchodku).
 
 ### § 40
@@ -568,6 +580,8 @@ Toto ustanovenie zakladá nárok na invalidný výsluhový dôchodok pre policaj
 
 - *NS SR* [1Sžso/72/2014](https://obcan.justice.sk/content/public/item/72131433-213b-458e-a89e-21b6385de0c9) — 31. 5. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-72-2014.md)
   > „Ako bolo vo vyššie citovanom texte rozsudku naznačené, výklad ustanovenia § 40 ods. 1 zák. č. 328/2002 Z. z. nielenže nevylučuje ale aj logicky viaže nárok na invalidný výsluhový dôchodok na obdobie po skončení služobného pomeru, kedy nejasnosti v degradácii zdravotného stavu colníka môžu vyústiť do stavu invalidity. Potom zásadné zotrvávanie na výklade ustanovenia § 40 takým spôsobom, že iba colník má právo žiadať na preverenie svojho zdravotného stavu, či ešte je alebo už nie je spôsobilý vykonávať službu colníka, nie je spravodlivým riešením situácie colníka, u ktorého sa v dôsledku služobného úrazu a neistých procesov rekonvalescencie, resp. pomaly sa prejavujúcich dôsledkov choroby z povolania znižuje jeho schopnosť vykonávať primerané civilné zamestnanie na alebo pod hranicu 20%, t. j. dochádza k vzniku negatívneho zdravotného stavu.“
+
+  **Neskôr zistené následky úrazu.** Pri bývalom colníkovi súd prihliadol na lekárske podklady a možný postupný vývoj následkov služobného úrazu. Odmietol výklad, ktorý by po skončení služby vylúčil posúdenie príčin neskôr zisteného zdravotného stavu posudkovými lekármi. Potvrdil zrušujúci rozsudok krajského súdu. Samotný nárok na invalidný výsluhový dôchodok tým ešte nebol priznaný (body 32 až 37 a výrok).
   *Poznámka:* Rozhodnutie sa týka colníka, ktorý bol podľa vtedajšieho znenia § 1 ods. 2 zahrnutý pod pojem policajt (dnes ozbrojený príslušník finančnej správy).
 
 ### § 42

@@ -65,10 +65,14 @@ Paragraf 58 je kľúčovým definičným ustanovením celej výsluhovej časti z
 
 - *NSS SR* [6Ssk/73/2023](https://obcan.justice.sk/content/public/item/9d9de2d9-ecd1-48f5-9b68-5d738498a7a0) — 22. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-73-2023.md)
   > „Najvyšší správny súd upriamuje pozornosť, že § 58 ods. 1 zákona č. 328/2002 Z. z. upravuje, čo sa považuje za dobu trvania služobného pomeru rozhodujúceho na vznik nároku na výsluhový príspevok, odchodné, úmrtné, výsluhový dôchodok a invalidný výsluhový dôchodok a pre výšku týchto dávok. Z toho dôvodu konajúci orgán je povinný vychádzať výslovne pri určovaní doby trvania služobného pomeru rozhodujúceho na vznik niektorej z dávok výsluhového zabezpečenia len z ustanovení § 58 ods. 1 písm. a/ až s/ zákona č. 328/2002 Z. z. (vo vzťahu k žalobcovi). Vzhľadom na taxatívne vymedzenie tohto zákonného znenia, konajúci orgán tak nemá priestor pre právnu úvahu, prípadne svojvoľné posúdenie, aká iná ďalšia doba by mohla byť považovaná za služobný pomer.“
+
+  **Štúdium pred vznikom služobného pomeru.** Pri žiadosti o zvýšenie už priznaného dôchodku súd vychádzal z uzavretého výpočtu započítateľných dôb. Počas štúdia žalobca ešte nebol v služobnom pomere ani nevykonával započítateľné zamestnanie. Tým sa jeho prípad líšil od kolegov, ktorí študovali počas služby. Kasačnú sťažnosť súd zamietol (body 31, 32 a 34).
 - *NS SR* [9Sžsk/97/2017](https://obcan.justice.sk/content/public/item/a300ad10-a0b3-40c3-9510-b4478698dc41) — 26. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-97-2017.md)
   > „V súvislosti s dôvodom dočasného pozbavenia výkonu štátnej služby ustanoveným v § 46 ods. 1 písm. a/ zákona č. 73/1998 Z. z., ktorým je dôvodné podozrenie z porušenia služobnej povinnosti zvlášť hrubým spôsobom, kasačný súd konštatuje, že sťažovateľovi nebolo možné započítať dobu dočasného pozbavenia výkonu štátnej služby, nakoľko nesplnil podmienku ustanovenú v § 58 ods. 3 písm. a/ zákona č. 328/2002 Z. z., ktorou je doplatenie rozdielu, o ktorý bol jeho služobný plat skrátený.“
   >
   > „Ak bude sťažovateľovi v budúcnosti doplatený rozdiel, o ktorý bol jeho služobný plat v dôsledku dočasného pozbavenia výkonu štátnej služby skrátený, bude povinnosťou žalovaného započítať mu s poukazom na § 105 ods. 5 zákona č. 328/2002 Z. z. dobu dočasného pozbavenia výkonu štátnej služby do celkovej doby trvania služobného pomeru.“
+
+  **Dočasné pozbavenie výkonu služby.** Rozhodovalo, či bol policajtovi doplatený rozdiel v služobnom plate. V čase rozhodovania doplatený nebol, preto súd akceptoval nezapočítanie sporného obdobia a kasačnú sťažnosť zamietol. Pre prípad neskoršieho doplatenia výslovne uviedol povinnosť započítať toto obdobie podľa § 105 ods. 5 (body 34, 35 a 38).
 
 ### § 59
 
@@ -228,12 +232,16 @@ Paragraf 68 je rozsiahlym a technicky najkomplikovanejším ustanovením tejto k
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [7Ssk/64/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-64-2025.md)
-  > „K sťažnostnej námietke, že správny súd zvolil formalistický jazykový výklad tohto ustanovenia, poukazujúc na slovo „percento“ v jednotnom čísle, kasačný súd poukazuje na vysvetlenie uvedené vyššie, že ustanovenie § 68 ods. 16 zákona č. 328/2002 Z. z. od 1. januára 2018 používa formuláciu „percento zvýšenia dôchodkových dávok ustanoveného na kalendárny rok“, čím sa rozumie presne to percento zvýšenia, ktoré bolo od 1. januára 2018 ustanovené v § 82 ods. 1 zákona č. 461/2003 Z. z. … Slovo „percento“ v spojení „percento zvýšenia“ sa v citovaných právnych predpisoch používa ako synonymum výrazu „percentuálna sadzba“, resp. „percentuálna miera“. Pokiaľ teda tieto ustanovenia hovoria o „percente“ zvýšenia, označujú týmto jednotným číslom (jednu) percentuálnu sadzbu, ale nie jeden percentuálny bod (v zmysle 1 %).“
+  > „Slovo „percento“ v spojení „percento zvýšenia“ sa v citovaných právnych predpisoch používa ako synonymum výrazu „percentuálna sadzba“, resp. „percentuálna miera“. Pokiaľ teda tieto ustanovenia hovoria o „percente“ zvýšenia, označujú týmto jednotným číslom (jednu) percentuálnu sadzbu, ale nie jeden percentuálny bod (v zmysle 1 %).“
+
+  **Riadna a mimoriadna valorizácia v roku 2023.** Pri zvýšení výsluhového dôchodku od 1. júla 2023 o 11,80 % súd riešil, či sa pridá aj mimoriadna valorizácia podľa § 293fzc zákona č. 461/2003 Z. z. V bodoch 9 a 10 prevzal závery rozsudku 7Ssk/27/2025 (najmä body 18 a 19). Odkaz na ročnú sadzbu spájal s medziročným rastom cien pre domácnosti dôchodcov. Pri mimoriadnej valorizácii poukázal na pevný júlový termín aj riziko dvojitého zohľadnenia tej istej inflácie. Nezahrnutie mimoriadnej valorizácie nepovažoval za medzeru, ktorú by mohol vyplniť analógiou. Kasačnú sťažnosť zamietol (body 13 až 15).
 - *NSS SR* [6Ssk/54/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-54-2024.md)
   > „Zároveň v prvej vete § 68 ods. 3 zákona č. 328/2002 Z.z. je upravené nezapočítanie doby výkonu služby zhodnotenej zvýhodneným započítaním do doby trvania služobného pomeru na účely zvýšenia výsluhového dôchodku.“
   >
   > „Zákonodarca môže pri posudzovaní nákladov na valorizáciu výsluhových dôchodkov posudzovať ekonomickú únosnosť takého opatrenia vzhľadom na možnosti štátu, môže prihliadnuť aj na celkovú úroveň (výšku) zabezpečenia výsluhovou dávkou a nemusí upraviť valorizáciu výsluhových dávok spôsobom obdobným valorizácii starobných dôchodkov.“
-  *Poznámka:* Rozhodnutie odkazuje na prvú vetu § 68 ods. 3 v staršom znení; v aktuálnom znení je nezapočítanie doby zhodnotenej zvýhodneným započítaním upravené v tretej vete § 68 ods. 3.
+
+  **Zvýšenie od 1. júla 2015.** Súd odlíšil pôvodnú výšku dávky od výpočtu jej každoročného zvýšenia. Zvýhodnený zápočet 28 rokov zostal zachovaný pre pôvodný nárok a jeho výšku. Pri určení pevnej sumy zvýšenia podľa vtedy posudzovaného § 68 ods. 3 vychádzal súd z 23 rokov skutočnej služby. Zmenu pravidiel budúceho zvyšovania posúdil ako prípustnú nepravú retroaktivitu a kasačnú sťažnosť zamietol (body 52 až 57).
+  *Poznámka k zneniu predpisu.* Bod 54 rozsudku uvádza pri nezapočítaní zvýhodnenej doby prvú vetu § 68 ods. 3. V znení účinnom 1. júla 2015 je pravidlo o nezapočítaní už v tretej vete. Prvá veta upravuje výpočet pevnej sumy zvýšenia. Rovnaké poradie viet má aj znenie účinné od 1. júla 2026.
 
 #### PIATA ČASŤ — SLUŽBY SOCIÁLNEHO ZABEZPEČENIA
 
